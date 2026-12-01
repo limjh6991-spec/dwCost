@@ -104,6 +104,16 @@ public class IfServiceImpl implements IfService {
 
         log.info("[IF] {} 적재 {}건 (yyyymm={}, selCode={}, requestId={})", ep.name(), loaded, yyyymm, selCode, requestId);
 
+        // ★0건 가드: 변환 프로시저 대부분이 해당 월 운영 자료를 DELETE 후 스테이징을 INSERT 하므로,
+        //   0건 수신 상태로 변환하면 그 달 자료가 비워진다(2026-11 VN 6~8월 수출매출 삭제 사례).
+        //   → 0건이면 변환하지 않고 실패로 돌려 트랜잭션 전체(스테이징 적재 포함)를 롤백, 기존 자료 유지.
+        if (ep.xformProc() != null && loaded <= 0) {
+            throw new IfFetchException(
+                    "수신 0건 — 기존 자료를 유지하고 반영하지 않았습니다 (" + (ymNorm == null ? "" : ymNorm + " / ") + ep.site() + ")."
+                            + " 원천(ERP/MES)에 해당 월 자료가 있는지 확인하세요.",
+                    debugPayload(maskedReq, json));
+        }
+
         // 3) 운영 반영: 변환 프로시저가 지정된 인터페이스는 적재 직후 자동 실행 (적재→운영 한 흐름, 수동 EXEC 불필요)
         //    ※마스터(useSelCode=false)도 xform 지정 시 실행 — @selCode='ACTUAL' 고정 전달 (예: ACCOUNT/DEPT 업서트)
         if (ep.xformProc() != null) {
