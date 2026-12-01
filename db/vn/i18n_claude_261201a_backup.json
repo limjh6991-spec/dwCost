@@ -1,0 +1,54 @@
+{
+ "i18n": [
+  [
+   136,
+   "mua hàng"
+  ],
+  [
+   828,
+   "tổng cộng"
+  ],
+  [
+   81,
+   "kiểm chứng"
+  ],
+  [
+   107,
+   "giá thành bán ra"
+  ],
+  [
+   728,
+   "Tỷ lệ đánh giá tồn công đoạn"
+  ]
+ ],
+ "dict": [
+  [
+   32,
+   "Bạn có muốn thực hiện?"
+  ],
+  [
+   152,
+   "Bạn có muốn xóa?"
+  ],
+  [
+   297,
+   "Bạn có muốn lưu?"
+  ],
+  [
+   582,
+   "Bạn có muốn thực thi?"
+  ],
+  [
+   693,
+   "Bạn có muốn tiếp tục?"
+  ],
+  [
+   902,
+   "Bạn có muốn tiến hành?"
+  ],
+  [
+   1084,
+   "Bạn có muốn tạo?"
+  ]
+ ]
+}

@@ -97,9 +97,15 @@ function isGridEl(el) {
     || !!(el.id && el.id.startsWith('realgrid'));
 }
 
+// 한글이 있거나, 영문이라도 문장 사전에 그대로 있는 문구(예: Log In, Password)만 번역
+function needsTrans(text) {
+  if (!text) return false;
+  return HANGUL.test(text) || Object.prototype.hasOwnProperty.call(koToVi, text.trim());
+}
+
 function translateTextNode(node) {
   const text = node.nodeValue;
-  if (!text || !HANGUL.test(text)) return;
+  if (!needsTrans(text)) return;
   const t = translateText(text.trim());
   if (t !== text.trim()) node.nodeValue = t;
 }
@@ -107,7 +113,7 @@ function translateTextNode(node) {
 function translateAttrs(el) {
   for (const attr of ['placeholder', 'title']) {
     const v = el.getAttribute(attr);
-    if (v && HANGUL.test(v)) {
+    if (needsTrans(v)) {
       const t = translateText(v.trim());
       if (t !== v.trim()) el.setAttribute(attr, t);
     }
@@ -122,7 +128,7 @@ export function translateTree(root) {
     if (node.nodeType !== 1 || SKIP_TAGS[node.tagName] || isGridEl(node)) return;
     if (node.tagName === 'OPTION') {
       const text = node.textContent.trim();
-      if (text && HANGUL.test(text)) {
+      if (needsTrans(text)) {
         const t = translateText(text);
         if (t !== text) node.textContent = t;
       }
