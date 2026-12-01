@@ -80,22 +80,7 @@ export default {
 			if(this.target[this.uid] == undefined) return;
       const { dataProvider, gridView } = gridInstances[this.gridId];
 
-			// Override gridView.setColumns to automatically translate headers
-			const originalSetColumns = gridView.setColumns.bind(gridView);
-			gridView.setColumns = (columns) => {
-				const currentLang = localStorage.getItem('locale') || 'ko';
-				if (currentLang === 'vi' && columns) {
-					const clonedCols = this.$_.cloneDeep(columns);
-					clonedCols.forEach(col => {
-						if (col.header && col.header.text) {
-							col.header.text = this.$trans(col.header.text);
-						}
-					});
-					originalSetColumns(clonedCols);
-				} else {
-					originalSetColumns(columns);
-				}
-			};
+			// 머리글·묶음제목·합계행 번역은 utils/i18n.js installGridI18n()에서 GridView 전체에 적용
 
 			gridView.setDataSource(dataProvider);
 			dataProvider.setFields(this.target[this.uid].fields);

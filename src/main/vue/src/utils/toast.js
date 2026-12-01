@@ -1,6 +1,7 @@
 import { toast } from 'vue3-toastify';
 import 'vue3-toastify/dist/index.css';
 import "@assets/style/toast.css";
+import { trans } from './i18n';
 
 // 기본 옵션 정의
 const defaultToastOptions = {
@@ -12,8 +13,9 @@ const defaultToastOptions = {
 
 // Toast 호출 함수
 const showToast = (type, message, options = {}) => {
-  //toastId 로 중복 출력 막기
-  toast[type](message, {toastId:message, ...defaultToastOptions, ...options});
+  //toastId 로 중복 출력 막기 (베트남어 선택 시 번역 문구 사용)
+  const text = trans(message);
+  toast[type](text, {toastId:text, ...defaultToastOptions, ...options});
 };
 
 export default showToast;

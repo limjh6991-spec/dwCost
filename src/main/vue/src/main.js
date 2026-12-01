@@ -23,81 +23,17 @@ import popup from './plugins/popup';
 import "@assets/style/realgrid.css";
 import "@assets/style/font.css";
 import zIndexManager from "@/utils/zIndexManager";
-// 번역 데이터는 DB API에서 동적 로드 (2차 사전: 단어 단위 매칭)
-let koToVi = {};      // 1차: 전체 텍스트 매칭용
-let koToViDict = {};   // 2차: 단어 사전 (긴 단어 우선)
-let dictKeys = [];     // 사전 키 배열 (긴 단어 우선 정렬됨)
+// 번역 데이터는 DB API에서 동적 로드 (1차 문장 / 2차 단어 사전) — utils/i18n.js
+import { trans, loadTranslations, translateTree, observeOverlays, installGridI18n } from './utils/i18n';
 
-// 텍스트에서 한국어 단어를 사전으로 치환
-function translateText(text) {
-  if (!text || typeof text !== 'string') return text;
-  const trimmed = text.trim();
-  if (!trimmed) return text;
-  
-  // 1. 정확 매칭 우선 (1차 테이블)
-  if (koToVi[trimmed]) return koToVi[trimmed];
-  
-  // 2. 단어 단위 치환 (2차 사전) - 긴 단어부터 매칭
-  let result = trimmed;
-  for (const ko of dictKeys) {
-    if (result.includes(ko)) {
-      result = result.split(ko).join(koToViDict[ko]);
-    }
-  }
-  return result;
-}
+// 그리드 머리글·묶음제목·합계행·빈 화면 안내문·엑셀 진행문구 번역 (직접 생성한 그리드 포함)
+installGridI18n();
 
-// DB에서 번역 데이터 로드 (localStorage 캐싱)
-async function loadTranslations() {
-  const currentLang = localStorage.getItem('locale') || 'ko';
-  if (currentLang !== 'vi') return;
-
-  // 캐시 확인
-  const cached1 = localStorage.getItem('i18n_full');
-  const cached2 = localStorage.getItem('i18n_dict');
-  const cachedTime = localStorage.getItem('i18n_cache_time');
-  const CACHE_TTL = 1000 * 60 * 60; // 1시간
-
-  if (cached1 && cached2 && cachedTime && (Date.now() - parseInt(cachedTime)) < CACHE_TTL) {
-    try {
-      koToVi = JSON.parse(cached1);
-      koToViDict = JSON.parse(cached2);
-      dictKeys = Object.keys(koToViDict);
-      console.log(`[i18n] 캐시 로드: 1차=${Object.keys(koToVi).length}건, 2차=${dictKeys.length}건`);
-      return;
-    } catch (e) {
-      localStorage.removeItem('i18n_full');
-      localStorage.removeItem('i18n_dict');
-    }
-  }
-
-  // API에서 로드
-  try {
-    const baseURL = process.env.VUE_APP_API_URL || '';
-    const [res1, res2] = await Promise.all([
-      fetch(`${baseURL}/api/public/i18n?lang=vi`),
-      fetch(`${baseURL}/api/public/i18n/dict?lang=vi`)
-    ]);
-    
-    if (res1.ok) {
-      const data = await res1.json();
-      koToVi = data.translations || {};
-    }
-    if (res2.ok) {
-      const data = await res2.json();
-      koToViDict = data.dict || {};
-      dictKeys = Object.keys(koToViDict); // 이미 긴 단어 우선 정렬됨
-    }
-    
-    // 캐시 저장
-    localStorage.setItem('i18n_full', JSON.stringify(koToVi));
-    localStorage.setItem('i18n_dict', JSON.stringify(koToViDict));
-    localStorage.setItem('i18n_cache_time', Date.now().toString());
-    console.log(`[i18n] API 로드: 1차=${Object.keys(koToVi).length}건, 2차=${dictKeys.length}건`);
-  } catch (e) {
-    console.warn('[i18n] API 연결 실패:', e.message);
-  }
-}
+// 브라우저 기본 알림·확인창 문구 번역
+const nativeAlert = window.alert.bind(window);
+const nativeConfirm = window.confirm.bind(window);
+window.alert = (message) => nativeAlert(trans(message));
+window.confirm = (message) => nativeConfirm(trans(message));
 
 //import * as ionicons5 from '@vicons/ionicons5';
 //import { LogInOutline } from '@vicons/ionicons5';
@@ -164,11 +100,7 @@ app.config.globalProperties.$moment = moment;
 app.config.globalProperties.$zIndexManager = zIndexManager;
 app.config.globalProperties.$trans = (text) => {
   if (!text) return '';
-  const currentLang = localStorage.getItem('locale') || 'ko';
-  if (currentLang === 'vi') {
-    return translateText(text);
-  }
-  return text;
+  return trans(text);
 };
 
 // Global Translation Mixin - 2차 사전 기반 단어 단위 번역
@@ -186,44 +118,9 @@ app.mixin({
         document.documentElement.setAttribute('data-app-lang', currentLang);
       }
       if (currentLang !== 'vi') return;
+      // 팝업(b-modal)처럼 body로 옮겨 그려지는 컴포넌트는 observeOverlays()가 번역
       if (this.$el && this.$el.nodeType === 1) {
-        const walk = (node) => {
-          if (node.classList && (
-            node.classList.contains('realgrid') || 
-            node.classList.contains('rg-root') || 
-            (node.id && node.id.startsWith('realgrid'))
-          )) {
-            return;
-          }
-          if (node.nodeType === 3) {
-            const text = node.nodeValue.trim();
-            if (text) {
-              const translated = translateText(text);
-              if (translated !== text) {
-                node.nodeValue = translated;
-              }
-            }
-          } else if (node.nodeType === 1) {
-            if (node.tagName === 'OPTION') {
-              const text = node.textContent.trim();
-              if (text) {
-                const translated = translateText(text);
-                if (translated !== text) {
-                  node.textContent = translated;
-                }
-              }
-            }
-            const placeholder = node.getAttribute('placeholder');
-            if (placeholder) {
-              const translated = translateText(placeholder.trim());
-              if (translated !== placeholder.trim()) {
-                node.setAttribute('placeholder', translated);
-              }
-            }
-            node.childNodes.forEach(walk);
-          }
-        };
-        walk(this.$el);
+        translateTree(this.$el);
       }
     }
   }
@@ -234,6 +131,7 @@ document.documentElement.setAttribute('data-app-lang', localStorage.getItem('loc
 
 // 번역 로드 후 앱 마운트
 loadTranslations().finally(() => {
+  observeOverlays();
   app.mount('#app');
 });
 

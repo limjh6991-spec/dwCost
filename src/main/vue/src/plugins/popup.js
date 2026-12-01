@@ -1,5 +1,6 @@
 import { createApp } from "vue";
 import PopupComponent from "@components/PopupComponent.vue";
+import { trans } from "@/utils/i18n";
 
 export default {
   install(app) {
@@ -10,12 +11,14 @@ export default {
 
     const modalInstance = modalComponent.mount(modalDiv);
 
+    // 별도 앱으로 떠서 화면 번역이 닿지 않으므로 제목·내용·버튼을 여기서 번역
     // $alert
     const $alert = function (title, message, callback) {
       modalInstance.show({
-        title,
-        message,
+        title: trans(title),
+        message: trans(message),
         mode: "alert",
+        confirmText: trans("확인"),
         callback,
       });
     };
@@ -23,11 +26,11 @@ export default {
     // $confirm
     const $confirm = function (title, message, callback) {
       modalInstance.show({
-        title,
-        message,
+        title: trans(title),
+        message: trans(message),
         mode: "confirm",
-        confirmText: "확인",
-        cancelText: "취소",
+        confirmText: trans("확인"),
+        cancelText: trans("취소"),
         callback,
       });
     };
@@ -35,11 +38,11 @@ export default {
     // $confirmYesOrNo
     const $confirmYesOrNo = function (title, message, callback) {
       modalInstance.show({
-        title,
-        message,
+        title: trans(title),
+        message: trans(message),
         mode: "confirmYesOrNo",
-        confirmText: "예",
-        cancelText: "아니오",
+        confirmText: trans("예"),
+        cancelText: trans("아니오"),
         callback,
       });
     };
