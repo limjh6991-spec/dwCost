@@ -1,0 +1,2642 @@
+[
+{
+"no": 1,
+"src": "엑셀 Export중입니다.",
+"lang": "한글+영문",
+"kind": "엑셀 내보내기 진행창(그리드)",
+"cur": "Excel ExportĐang thực hiện.",
+"state": "단어 조합 번역 → 문장 번역 필요"
+},
+{
+"no": 2,
+"src": "조회된 데이터가 없습니다.",
+"lang": "한글",
+"kind": "그리드 빈 화면 안내문",
+"cur": "Đã tìm kiếm Dữ liệu Không có.",
+"state": "단어 조합 번역 → 문장 번역 필요"
+},
+{
+"no": 3,
+"src": "엑셀 내보내기가 완료되었습니다!",
+"lang": "한글",
+"kind": "브라우저 기본 알림(alert)",
+"cur": "Excel Xuất ra Đã hoàn thành!",
+"state": "단어 조합 번역 → 문장 번역 필요"
+},
+{
+"no": 4,
+"src": "확인",
+"lang": "한글",
+"kind": "팝업창 문구(버튼·라벨), 확인창 버튼, 확인창(확인/취소)",
+"cur": "Xác nhận",
+"state": "문장 번역 있음(검수 필요)"
+},
+{
+"no": 5,
+"src": "년월 선택해주세요.",
+"lang": "한글",
+"kind": "알림 토스트(화면 상단)",
+"cur": "Năm tháng Vui lòng chọn.",
+"state": "단어 조합 번역 → 문장 번역 필요"
+},
+{
+"no": 6,
+"src": "삭제 중 에러가 발생했습니다.",
+"lang": "한글",
+"kind": "알림 토스트(화면 상단), 확인창(확인/취소)",
+"cur": "Xóa 중 Lỗi Đã xảy ra.",
+"state": "한글 남음 → 번역 필요"
+},
+{
+"no": 7,
+"src": "저장완료",
+"lang": "한글",
+"kind": "알림 토스트(화면 상단), 확인창(확인/취소)",
+"cur": "Đã lưu",
+"state": "문장 번역 있음(검수 필요)"
+},
+{
+"no": 8,
+"src": "에러발생. 다시 작업해주세요.",
+"lang": "한글",
+"kind": "알림 토스트(화면 상단), 확인창(확인/취소)",
+"cur": "Phát sinh lỗi. Lại Vui lòng thực hiện.",
+"state": "단어 조합 번역 → 문장 번역 필요"
+},
+{
+"no": 9,
+"src": "${deletedCount}건이 삭제되었습니다.",
+"lang": "한글",
+"kind": "알림 토스트(화면 상단), 확인창(확인/취소)",
+"cur": "${deletedCount}건이 Đã xóa.",
+"state": "한글 남음 → 번역 필요"
+},
+{
+"no": 10,
+"src": "API 호출",
+"lang": "한글+영문",
+"kind": "화면 문구(버튼·라벨)",
+"cur": "API Gọi",
+"state": "단어 조합 번역 → 문장 번역 필요"
+},
+{
+"no": 11,
+"src": "합계",
+"lang": "한글",
+"kind": "그리드 그룹 머리글, 그리드 머리글(화면이 직접 만든 그리드), 그리드 합계행",
+"cur": "Tổng cộng",
+"state": "문장 번역 있음(검수 필요)"
+},
+{
+"no": 12,
+"src": "삭제할 행을 선택하세요",
+"lang": "한글",
+"kind": "알림 토스트(화면 상단)",
+"cur": "Cần xóa Dòng Vui lòng chọn",
+"state": "단어 조합 번역 → 문장 번역 필요"
+},
+{
+"no": 13,
+"src": "수정하신 내용을 저장 하시겠습니까?",
+"lang": "한글",
+"kind": "확인창(확인/취소)",
+"cur": "Đã chỉnh sửa Nội dung Lưu Bạn có muốn thực hiện??",
+"state": "단어 조합 번역 → 문장 번역 필요"
+},
+{
+"no": 14,
+"src": "변경된 내용이 없습니다.",
+"lang": "한글",
+"kind": "알림 토스트(화면 상단)",
+"cur": "Đã thay đổi Nội dung Không có.",
+"state": "단어 조합 번역 → 문장 번역 필요"
+},
+{
+"no": 15,
+"src": "${deletedCount}건을 삭제하시겠습니까?",
+"lang": "한글",
+"kind": "확인창(확인/취소)",
+"cur": "${deletedCount}건을 Bạn có muốn xóa??",
+"state": "한글 남음 → 번역 필요"
+},
+{
+"no": 16,
+"src": "File is empty",
+"lang": "영문",
+"kind": "서버(Java) 응답·오류",
+"cur": "File is empty",
+"state": "영문 그대로 → 번역 필요"
+},
+{
+"no": 17,
+"src": "File upload failed",
+"lang": "영문",
+"kind": "서버(Java) 응답·오류",
+"cur": "File upload failed",
+"state": "영문 그대로 → 번역 필요"
+},
+{
+"no": 18,
+"src": "필수 입력입니다.",
+"lang": "한글",
+"kind": "메시지 문구(변수→팝업)",
+"cur": "Bắt buộc Là mục nhập.",
+"state": "단어 조합 번역 → 문장 번역 필요"
+},
+{
+"no": 19,
+"src": "업로드 팝업",
+"lang": "한글",
+"kind": "팝업 제목",
+"cur": "Tải lên Cửa sổ bật lên (popup)",
+"state": "단어 조합 번역 → 문장 번역 필요"
+},
+{
+"no": 20,
+"src": "중복 입력입니다.",
+"lang": "한글",
+"kind": "메시지 문구(변수→팝업)",
+"cur": "trùng lặp Là mục nhập.",
+"state": "단어 조합 번역 → 문장 번역 필요"
+},
+{
+"no": 21,
+"src": "${this.params.yyyymm}월은 결산이 마감되었습니다.",
+"lang": "한글",
+"kind": "알림 토스트(화면 상단)",
+"cur": "${this.params.yyyymm}Tháng은 Quyết toán이 Khóa sổĐã hoàn tất.",
+"state": "한글 남음 → 번역 필요"
+},
+{
+"no": 22,
+"src": "${checkedRows.length}건이 삭제되었습니다.",
+"lang": "한글",
+"kind": "알림 토스트(화면 상단), 확인창(확인/취소)",
+"cur": "${checkedRows.length}건이 Đã xóa.",
+"state": "한글 남음 → 번역 필요"
+},
+{
+"no": 23,
+"src": "상세 EXPEN_SEL 리스트",
+"lang": "한글+영문",
+"kind": "팝업 제목",
+"cur": "Chi tiết EXPEN_SEL Danh sách",
+"state": "단어 조합 번역 → 문장 번역 필요"
+},
+{
+"no": 24,
+"src": "기준월을 선택해주세요.",
+"lang": "한글",
+"kind": "알림 토스트(화면 상단)",
+"cur": "Tháng cơ sở Vui lòng chọn.",
+"state": "단어 조합 번역 → 문장 번역 필요"
+},
+{
+"no": 25,
+"src": "${checkedRows.length}건을 삭제하시겠습니까?",
+"lang": "한글",
+"kind": "확인창(확인/취소)",
+"cur": "${checkedRows.length}건을 Bạn có muốn xóa??",
+"state": "한글 남음 → 번역 필요"
+},
+{
+"no": 26,
+"src": "닫기",
+"lang": "한글",
+"kind": "팝업창 문구(버튼·라벨)",
+"cur": "Đóng",
+"state": "문장 번역 있음(검수 필요)"
+},
+{
+"no": 27,
+"src": "저장되었습니다.",
+"lang": "한글",
+"kind": "알림 토스트(화면 상단)",
+"cur": "Đã lưu.",
+"state": "단어 조합 번역 → 문장 번역 필요"
+},
+{
+"no": 28,
+"src": "PFL전 50%",
+"lang": "한글+영문",
+"kind": "그리드 그룹 머리글, 그리드 머리글",
+"cur": "PFL전 50%",
+"state": "한글 남음 → 번역 필요"
+},
+{
+"no": 29,
+"src": "PFL후 90%",
+"lang": "한글+영문",
+"kind": "그리드 그룹 머리글, 그리드 머리글",
+"cur": "PFL후 90%",
+"state": "한글 남음 → 번역 필요"
+},
+{
+"no": 30,
+"src": "visible",
+"lang": "영문",
+"kind": "그리드 머리글(문자형)",
+"cur": "visible",
+"state": "영문 그대로 → 번역 필요"
+},
+{
+"no": 31,
+"src": "개발",
+"lang": "한글",
+"kind": "그리드 그룹 머리글, 그리드 머리글(화면이 직접 만든 그리드)",
+"cur": "Phát triển",
+"state": "문장 번역 있음(검수 필요)"
+},
+{
+"no": 32,
+"src": "생성이 완료되었습니다.",
+"lang": "한글",
+"kind": "알림 토스트(화면 상단), 확인창(확인/취소)",
+"cur": "Tạo Đã hoàn thành.",
+"state": "단어 조합 번역 → 문장 번역 필요"
+},
+{
+"no": 33,
+"src": "선택",
+"lang": "한글",
+"kind": "확인창(예/아니오)",
+"cur": "Chọn",
+"state": "문장 번역 있음(검수 필요)"
+},
+{
+"no": 34,
+"src": "양산",
+"lang": "한글",
+"kind": "그리드 그룹 머리글, 그리드 머리글(화면이 직접 만든 그리드)",
+"cur": "Sản xuất hàng loạt",
+"state": "문장 번역 있음(검수 필요)"
+},
+{
+"no": 35,
+"src": "엑셀 다운로드 중입니다.",
+"lang": "한글",
+"kind": "엑셀 내보내기 진행창(그리드)",
+"cur": "Excel Tải xuống Đang thực hiện.",
+"state": "단어 조합 번역 → 문장 번역 필요"
+},
+{
+"no": 36,
+"src": "이월 데이터가 존재하지 않습니다.",
+"lang": "한글",
+"kind": "알림 토스트(화면 상단), 확인창(확인/취소)",
+"cur": "Chuyển kỳ Dữ liệu Không tồn tại Không.",
+"state": "단어 조합 번역 → 문장 번역 필요"
+},
+{
+"no": 37,
+"src": "카세트",
+"lang": "한글",
+"kind": "그리드 그룹 머리글, 그리드 머리글(화면이 직접 만든 그리드)",
+"cur": "카세트",
+"state": "한글 남음 → 번역 필요"
+},
+{
+"no": 38,
+"src": "구매",
+"lang": "한글",
+"kind": "그리드 머리글(화면이 직접 만든 그리드)",
+"cur": "mua hàng",
+"state": "문장 번역 있음(검수 필요)"
+},
+{
+"no": 39,
+"src": "년월을 먼저 선택해주세요.",
+"lang": "한글",
+"kind": "알림 토스트(화면 상단)",
+"cur": "Năm/tháng Trước tiên Vui lòng chọn.",
+"state": "단어 조합 번역 → 문장 번역 필요"
+},
+{
+"no": 40,
+"src": "데이터 가져오기 성공. 저장 버튼을 눌러야 데이터가 저장됩니다.",
+"lang": "한글",
+"kind": "알림 토스트(화면 상단)",
+"cur": "Dữ liệu Nhập vào Thành công. Lưu Nút Phải nhấn Dữ liệu Được lưu.",
+"state": "단어 조합 번역 → 문장 번역 필요"
+},
+{
+"no": 41,
+"src": "데이터 생성 중 오류가 발생했습니다.",
+"lang": "한글",
+"kind": "알림 토스트(화면 상단)",
+"cur": "Dữ liệu tạo ra 중 Lỗi Đã xảy ra.",
+"state": "한글 남음 → 번역 필요"
+},
+{
+"no": 42,
+"src": "마감된 결산월(%s)은 실행할 수 없습니다.",
+"lang": "한글",
+"kind": "DB 프로시저 오류",
+"cur": "Khóa sổ된 Tháng quyết toán(%s)은 Thực hiện할 수 Không có.",
+"state": "한글 남음 → 번역 필요"
+},
+{
+"no": 43,
+"src": "선택된 Role이 없습니다.",
+"lang": "한글+영문",
+"kind": "알림 토스트(화면 상단)",
+"cur": "Đã chọn Role이 Không có.",
+"state": "한글 남음 → 번역 필요"
+},
+{
+"no": 44,
+"src": "이미 해당월의 데이터가 존재합니다.",
+"lang": "한글",
+"kind": "알림 토스트(화면 상단)",
+"cur": "Đã Của tháng tương ứng Dữ liệu Đã tồn tại.",
+"state": "단어 조합 번역 → 문장 번역 필요"
+},
+{
+"no": 45,
+"src": "이월 처리 중 예기치 못한 응답입니다.",
+"lang": "한글",
+"kind": "알림 토스트(화면 상단)",
+"cur": "Chuyển kỳ Xử lý 중 Không lường trước Không thể Là phản hồi.",
+"state": "한글 남음 → 번역 필요"
+},
+{
+"no": 46,
+"src": "이월 처리 중 오류가 발생했습니다.",
+"lang": "한글",
+"kind": "알림 토스트(화면 상단)",
+"cur": "Chuyển kỳ Xử lý 중 Lỗi Đã xảy ra.",
+"state": "한글 남음 → 번역 필요"
+},
+{
+"no": 47,
+"src": "이월할 데이터가 없습니다.",
+"lang": "한글",
+"kind": "알림 토스트(화면 상단)",
+"cur": "Cần chuyển kỳ Dữ liệu Không có.",
+"state": "단어 조합 번역 → 문장 번역 필요"
+},
+{
+"no": 48,
+"src": "제품명",
+"lang": "한글",
+"kind": "그리드 머리글(화면이 직접 만든 그리드)",
+"cur": "Tên sản phẩm",
+"state": "문장 번역 있음(검수 필요)"
+},
+{
+"no": 49,
+"src": "회계",
+"lang": "한글",
+"kind": "그리드 머리글(화면이 직접 만든 그리드)",
+"cur": "회계",
+"state": "한글 남음 → 번역 필요"
+},
+{
+"no": 50,
+"src": " 미설정",
+"lang": "한글",
+"kind": "서버(Java) 응답·오류",
+"cur": "미설정",
+"state": "한글 남음 → 번역 필요"
+},
+{
+"no": 51,
+"src": "${successLabel || key} API를 호출하시겠습니까?",
+"lang": "한글+영문",
+"kind": "브라우저 기본 확인(confirm), 확인창(확인/취소)",
+"cur": "${successLabel || key} API를 GọiBạn có muốn thực hiện??",
+"state": "한글 남음 → 번역 필요"
+},
+{
+"no": 52,
+"src": "'menuId' is missing or empty.",
+"lang": "영문",
+"kind": "서버(Java) 응답·오류",
+"cur": "'menuId' is missing or empty.",
+"state": "영문 그대로 → 번역 필요"
+},
+{
+"no": 53,
+"src": "Agent",
+"lang": "영문",
+"kind": "그리드 머리글",
+"cur": "Agent",
+"state": "영문 그대로 → 번역 필요"
+},
+{
+"no": 54,
+"src": "Buyer",
+"lang": "영문",
+"kind": "그리드 머리글",
+"cur": "Buyer",
+"state": "영문 그대로 → 번역 필요"
+},
+{
+"no": 55,
+"src": "Failed to retrieve mapper ID: No mapper found for menu ID '",
+"lang": "영문",
+"kind": "서버(Java) 응답·오류",
+"cur": "Failed to retrieve mapper ID: No mapper found for menu ID '",
+"state": "영문 그대로 → 번역 필요"
+},
+{
+"no": 56,
+"src": "MODEL을 입력해주세요.",
+"lang": "한글+영문",
+"kind": "메시지 문구(변수→팝업)",
+"cur": "MODEL을 Vui lòng nhập.",
+"state": "한글 남음 → 번역 필요"
+},
+{
+"no": 57,
+"src": "RUN LIST",
+"lang": "영문",
+"kind": "팝업 제목",
+"cur": "RUN LIST",
+"state": "영문 그대로 → 번역 필요"
+},
+{
+"no": 58,
+"src": "Remarks",
+"lang": "영문",
+"kind": "그리드 머리글",
+"cur": "Remarks",
+"state": "영문 그대로 → 번역 필요"
+},
+{
+"no": 59,
+"src": "You do not have permission to access this resource.",
+"lang": "영문",
+"kind": "서버(Java) 응답·오류",
+"cur": "You do not have permission to access this resource.",
+"state": "영문 그대로 → 번역 필요"
+},
+{
+"no": 60,
+"src": "mat_class",
+"lang": "영문",
+"kind": "그리드 머리글",
+"cur": "mat_class",
+"state": "영문 그대로 → 번역 필요"
+},
+{
+"no": 61,
+"src": "sel_code",
+"lang": "영문",
+"kind": "그리드 머리글",
+"cur": "sel_code",
+"state": "영문 그대로 → 번역 필요"
+},
+{
+"no": 62,
+"src": "yyyymm",
+"lang": "영문",
+"kind": "그리드 머리글",
+"cur": "yyyymm",
+"state": "영문 그대로 → 번역 필요"
+},
+{
+"no": 63,
+"src": "ⓒ 2024 DOWOOINSYS",
+"lang": "영문",
+"kind": "화면 문구(버튼·라벨)",
+"cur": "ⓒ 2024 DOWOOINSYS",
+"state": "영문 그대로 → 번역 필요"
+},
+{
+"no": 64,
+"src": "그리드 정보를 찾을 수 없습니다.",
+"lang": "한글",
+"kind": "알림 토스트(화면 상단)",
+"cur": "Lưới Thông tin Cần tìm 수 Không có.",
+"state": "한글 남음 → 번역 필요"
+},
+{
+"no": 65,
+"src": "기존데이터를 삭제하고 새로 생성하시겠습니까?",
+"lang": "한글",
+"kind": "확인창(확인/취소)",
+"cur": "Dữ liệu hiện có Xóa và Mới Bạn có muốn tạo??",
+"state": "단어 조합 번역 → 문장 번역 필요"
+},
+{
+"no": 66,
+"src": "년월 선택해 주세요.",
+"lang": "한글",
+"kind": "알림 토스트(화면 상단)",
+"cur": "Năm tháng Chọn Vui lòng.",
+"state": "단어 조합 번역 → 문장 번역 필요"
+},
+{
+"no": 67,
+"src": "년월을 선택해 주세요.",
+"lang": "한글",
+"kind": "알림 토스트(화면 상단)",
+"cur": "Năm/tháng Chọn Vui lòng.",
+"state": "단어 조합 번역 → 문장 번역 필요"
+},
+{
+"no": 68,
+"src": "대상 행 정보를 찾을 수 없습니다.",
+"lang": "한글",
+"kind": "알림 토스트(화면 상단)",
+"cur": "Đối tượng 행 Thông tin Cần tìm 수 Không có.",
+"state": "한글 남음 → 번역 필요"
+},
+{
+"no": 69,
+"src": "데이터 생성이 완료되었습니다.",
+"lang": "한글",
+"kind": "서버(Java) 응답·오류, 알림 토스트(화면 상단)",
+"cur": "Dữ liệu Tạo Đã hoàn thành.",
+"state": "단어 조합 번역 → 문장 번역 필요"
+},
+{
+"no": 70,
+"src": "데이터 조회 중 오류가 발생했습니다.",
+"lang": "한글",
+"kind": "알림 토스트(화면 상단), 알림창(확인 버튼)",
+"cur": "Dữ liệu Tìm kiếm 중 Lỗi Đã xảy ra.",
+"state": "한글 남음 → 번역 필요"
+},
+{
+"no": 71,
+"src": "데이터를 가져오는 중 오류 발생",
+"lang": "한글",
+"kind": "알림 토스트(화면 상단)",
+"cur": "Dữ liệu Đang lấy về 중 Lỗi Phát sinh",
+"state": "한글 남음 → 번역 필요"
+},
+{
+"no": 72,
+"src": "데이터를 생성 중입니다.",
+"lang": "한글",
+"kind": "알림 토스트(화면 상단), 확인창(확인/취소)",
+"cur": "Dữ liệu tạo ra Đang thực hiện.",
+"state": "단어 조합 번역 → 문장 번역 필요"
+},
+{
+"no": 73,
+"src": "매출상계",
+"lang": "한글",
+"kind": "그리드 머리글, 화면 속성(제목·안내문)",
+"cur": "Doanh thu상계",
+"state": "한글 남음 → 번역 필요"
+},
+{
+"no": 74,
+"src": "모델 투입비용",
+"lang": "한글",
+"kind": "팝업 제목",
+"cur": "Model chi phí đầu vào",
+"state": "단어 조합 번역 → 문장 번역 필요"
+},
+{
+"no": 75,
+"src": "사업구분",
+"lang": "한글",
+"kind": "그리드 머리글(화면이 직접 만든 그리드)",
+"cur": "Phân loại doanh nghiệp",
+"state": "문장 번역 있음(검수 필요)"
+},
+{
+"no": 76,
+"src": "사업부문",
+"lang": "한글",
+"kind": "그리드 머리글",
+"cur": "사업부문",
+"state": "한글 남음 → 번역 필요"
+},
+{
+"no": 77,
+"src": "삭제 중 에러가 발생했습니다: ${errorMsg}",
+"lang": "한글",
+"kind": "알림 토스트(화면 상단), 확인창(확인/취소)",
+"cur": "Xóa 중 Lỗi Đã xảy ra: ${errorMsg}",
+"state": "한글 남음 → 번역 필요"
+},
+{
+"no": 78,
+"src": "삭제 하시겠습니까?",
+"lang": "한글",
+"kind": "확인창(예/아니오)",
+"cur": "Xóa Bạn có muốn thực hiện??",
+"state": "단어 조합 번역 → 문장 번역 필요"
+},
+{
+"no": 79,
+"src": "삭제되었습니다.",
+"lang": "한글",
+"kind": "알림 토스트(화면 상단), 확인창(확인/취소)",
+"cur": "Đã xóa.",
+"state": "단어 조합 번역 → 문장 번역 필요"
+},
+{
+"no": 80,
+"src": "삭제제되었습니다.",
+"lang": "한글",
+"kind": "알림 토스트(화면 상단)",
+"cur": "Đã xóa.",
+"state": "단어 조합 번역 → 문장 번역 필요"
+},
+{
+"no": 81,
+"src": "상세 MAT_CLASS별 금액",
+"lang": "한글+영문",
+"kind": "팝업 제목",
+"cur": "Chi tiết MAT_CLASS별 Số tiền",
+"state": "한글 남음 → 번역 필요"
+},
+{
+"no": 82,
+"src": "생성 버튼을 클릭하면 ${this.params.yyyymm}월 ${this.params.site} 매출원가를 생성 합니다",
+"lang": "한글",
+"kind": "메시지 문구(변수→팝업)",
+"cur": "tạo ra Nút 클릭하면 ${this.params.yyyymm}Tháng ${this.params.site} Giá vốn hàng bán를 tạo ra Thực hiện",
+"state": "한글 남음 → 번역 필요"
+},
+{
+"no": 83,
+"src": "서버에 문제가 발생했습니다. 잠시 후 다시 시도하세요.",
+"lang": "한글",
+"kind": "알림 토스트(화면 상단)",
+"cur": "Trên máy chủ Vấn đề Đã xảy ra. Chốc lát 후 Lại Vui lòng thử.",
+"state": "한글 남음 → 번역 필요"
+},
+{
+"no": 84,
+"src": "선택된 권한이 없습니다.",
+"lang": "한글",
+"kind": "알림 토스트(화면 상단)",
+"cur": "Đã chọn Quyền Không có.",
+"state": "단어 조합 번역 → 문장 번역 필요"
+},
+{
+"no": 85,
+"src": "선택된 사용자가 없습니다.",
+"lang": "한글",
+"kind": "알림 토스트(화면 상단)",
+"cur": "Đã chọn Người dùng Không có.",
+"state": "단어 조합 번역 → 문장 번역 필요"
+},
+{
+"no": 86,
+"src": "선택된 정보가 없습니다.",
+"lang": "한글",
+"kind": "알림 토스트(화면 상단)",
+"cur": "Đã chọn Thông tin Không có.",
+"state": "단어 조합 번역 → 문장 번역 필요"
+},
+{
+"no": 87,
+"src": "시스템 관리자에게 문의하십시오.\\n",
+"lang": "한글",
+"kind": "알림 토스트(화면 상단)",
+"cur": "Hệ thống Cho quản trị viên Vui lòng liên hệ.\\n",
+"state": "단어 조합 번역 → 문장 번역 필요"
+},
+{
+"no": 88,
+"src": "실행 버튼을 클릭하면 ${this.params.yyyymm}월 ${this.params.site} [${this.title}]을(를) 실행합니다",
+"lang": "한글",
+"kind": "메시지 문구(변수→팝업)",
+"cur": "Thực hiện Nút 클릭하면 ${this.params.yyyymm}Tháng ${this.params.site} [${this.title}]을(를) Thực hiệnThực hiện",
+"state": "한글 남음 → 번역 필요"
+},
+{
+"no": 89,
+"src": "실행 버튼을 클릭하면 ${this.params.yyyymm}월 ${this.params.site} 가공비 배부를 실행 합니다",
+"lang": "한글",
+"kind": "메시지 문구(변수→팝업)",
+"cur": "Thực hiện Nút 클릭하면 ${this.params.yyyymm}Tháng ${this.params.site} chi phí xử lý Phân bổ를 Thực hiện Thực hiện",
+"state": "한글 남음 → 번역 필요"
+},
+{
+"no": 90,
+"src": "실행 버튼을 클릭하면 ${this.params.yyyymm}월 ${this.params.site} 경비 집계를 실행 합니다",
+"lang": "한글",
+"kind": "메시지 문구(변수→팝업)",
+"cur": "Thực hiện Nút 클릭하면 ${this.params.yyyymm}Tháng ${this.params.site} Chi phí sản xuất chung Tổng hợp를 Thực hiện Thực hiện",
+"state": "한글 남음 → 번역 필요"
+},
+{
+"no": 91,
+"src": "실행 버튼을 클릭하면 ${this.params.yyyymm}월 ${this.params.site} 경비/재료비 배부를 실행 합니다",
+"lang": "한글",
+"kind": "메시지 문구(변수→팝업)",
+"cur": "Thực hiện Nút 클릭하면 ${this.params.yyyymm}Tháng ${this.params.site} Chi phí sản xuất chung/Chi phí nguyên vật liệu Phân bổ를 Thực hiện Thực hiện",
+"state": "한글 남음 → 번역 필요"
+},
+{
+"no": 92,
+"src": "실행 버튼을 클릭하면 ${this.params.yyyymm}월 ${this.params.site} 기준정보 데이터 이월 실행 합니다",
+"lang": "한글",
+"kind": "메시지 문구(변수→팝업)",
+"cur": "Thực hiện Nút 클릭하면 ${this.params.yyyymm}Tháng ${this.params.site} Thông tin cơ bản Dữ liệu Chuyển kỳ Thực hiện Thực hiện",
+"state": "한글 남음 → 번역 필요"
+},
+{
+"no": 93,
+"src": "실행 버튼을 클릭하면 ${this.params.yyyymm}월 ${this.params.site} 재료비 배부를 실행 합니다",
+"lang": "한글",
+"kind": "메시지 문구(변수→팝업)",
+"cur": "Thực hiện Nút 클릭하면 ${this.params.yyyymm}Tháng ${this.params.site} Chi phí nguyên vật liệu Phân bổ를 Thực hiện Thực hiện",
+"state": "한글 남음 → 번역 필요"
+},
+{
+"no": 94,
+"src": "실행 버튼을 클릭하면 ${this.params.yyyymm}월 ${this.params.site} 재료비 집계를 실행 합니다",
+"lang": "한글",
+"kind": "메시지 문구(변수→팝업)",
+"cur": "Thực hiện Nút 클릭하면 ${this.params.yyyymm}Tháng ${this.params.site} Chi phí nguyên vật liệu Tổng hợp를 Thực hiện Thực hiện",
+"state": "한글 남음 → 번역 필요"
+},
+{
+"no": 95,
+"src": "실행 버튼을 클릭하면 ${this.params.yyyymm}월 ${this.params.site} 제품수불 집계를 실행 합니다",
+"lang": "한글",
+"kind": "메시지 문구(변수→팝업)",
+"cur": "Thực hiện Nút 클릭하면 ${this.params.yyyymm}Tháng ${this.params.site} Nhập xuất thành phẩm Tổng hợp를 Thực hiện Thực hiện",
+"state": "한글 남음 → 번역 필요"
+},
+{
+"no": 96,
+"src": "오류",
+"lang": "한글",
+"kind": "알림창(확인 버튼)",
+"cur": "Lỗi",
+"state": "문장 번역 있음(검수 필요)"
+},
+{
+"no": 97,
+"src": "저장 중 에러가 발생했습니다.",
+"lang": "한글",
+"kind": "알림 토스트(화면 상단), 확인창(확인/취소)",
+"cur": "Lưu 중 Lỗi Đã xảy ra.",
+"state": "한글 남음 → 번역 필요"
+},
+{
+"no": 98,
+"src": "제품",
+"lang": "한글",
+"kind": "그리드 머리글(화면이 직접 만든 그리드)",
+"cur": "Thành phẩm",
+"state": "문장 번역 있음(검수 필요)"
+},
+{
+"no": 99,
+"src": "총합계",
+"lang": "한글",
+"kind": "그리드 머리글(화면이 직접 만든 그리드)",
+"cur": "tổng cộng",
+"state": "문장 번역 있음(검수 필요)"
+},
+{
+"no": 100,
+"src": "한자리로 입력해주세요.",
+"lang": "한글",
+"kind": "메시지 문구(변수→팝업)",
+"cur": "Về một chữ số Vui lòng nhập.",
+"state": "단어 조합 번역 → 문장 번역 필요"
+},
+{
+"no": 101,
+"src": " [ERP원문 Result: ",
+"lang": "한글+영문",
+"kind": "서버(Java) 응답·오류",
+"cur": "[ERP원문 Result:",
+"state": "한글 남음 → 번역 필요"
+},
+{
+"no": 102,
+"src": " certId/certKey/dsnOper/dsnBis) 미설정 - 환경변수로 주입 필요",
+"lang": "한글+영문",
+"kind": "서버(Java) 응답·오류",
+"cur": "certId/certKey/dsnOper/dsnBis) 미설정 - 환경변수로 주입 필요",
+"state": "한글 남음 → 번역 필요"
+},
+{
+"no": 103,
+"src": "${successLabel || key} ${res.loaded}건 수신·적재되었습니다.",
+"lang": "한글",
+"kind": "알림 토스트(화면 상단)",
+"cur": "${successLabel || key} ${res.loaded}건 수신·적재Đã hoàn tất.",
+"state": "한글 남음 → 번역 필요"
+},
+{
+"no": 104,
+"src": "${this._normalizeYyyymm(this.params.yyyymm)} ${this.currency} 환율이 등록되지 않았습니다. USD로 표시합니다.",
+"lang": "한글+영문",
+"kind": "알림 토스트(화면 상단)",
+"cur": "${this._normalizeYyyymm(this.params.yyyymm)} ${this.currency} Tỷ giá Đăng kýKhông được Đã không. USD로 Hiển thịThực hiện.",
+"state": "한글 남음 → 번역 필요"
+},
+{
+"no": 105,
+"src": "${this.currency} 환율이 등록되지 않았습니다. USD로 표시합니다.",
+"lang": "한글+영문",
+"kind": "알림 토스트(화면 상단)",
+"cur": "${this.currency} Tỷ giá Đăng kýKhông được Đã không. USD로 Hiển thịThực hiện.",
+"state": "한글 남음 → 번역 필요"
+},
+{
+"no": 106,
+"src": "'queryId' is missing or empty.",
+"lang": "영문",
+"kind": "서버(Java) 응답·오류",
+"cur": "'queryId' is missing or empty.",
+"state": "영문 그대로 → 번역 필요"
+},
+{
+"no": 107,
+"src": "API 호출 실패: ${res ? res.message : '응답 없음'}",
+"lang": "한글+영문",
+"kind": "알림 토스트(화면 상단)",
+"cur": "API Gọi Thất bại: ${res ? res.message : 'Phản hồi Không có'}",
+"state": "단어 조합 번역 → 문장 번역 필요"
+},
+{
+"no": 108,
+"src": "API 호출 중 오류가 발생했습니다.",
+"lang": "한글+영문",
+"kind": "알림 토스트(화면 상단)",
+"cur": "API Gọi 중 Lỗi Đã xảy ra.",
+"state": "한글 남음 → 번역 필요"
+},
+{
+"no": 109,
+"src": "An error occurred during file upload.",
+"lang": "영문",
+"kind": "알림 토스트(화면 상단)",
+"cur": "An error occurred during file upload.",
+"state": "영문 그대로 → 번역 필요"
+},
+{
+"no": 110,
+"src": "An error occurred while fetching data: ",
+"lang": "영문",
+"kind": "서버(Java) 응답·오류",
+"cur": "An error occurred while fetching data: ",
+"state": "영문 그대로 → 번역 필요"
+},
+{
+"no": 111,
+"src": "An error occurred while saving the data. Rolling back the transaction.",
+"lang": "영문",
+"kind": "서버(Java) 응답·오류",
+"cur": "An error occurred while saving the data. Rolling back the transaction.",
+"state": "영문 그대로 → 번역 필요"
+},
+{
+"no": 112,
+"src": "BOM유무",
+"lang": "한글+영문",
+"kind": "그리드 머리글",
+"cur": "BOM유무",
+"state": "한글 남음 → 번역 필요"
+},
+{
+"no": 113,
+"src": "Data save failed: ",
+"lang": "영문",
+"kind": "서버(Java) 응답·오류",
+"cur": "Data save failed: ",
+"state": "영문 그대로 → 번역 필요"
+},
+{
+"no": 114,
+"src": "Data saved successfully.",
+"lang": "영문",
+"kind": "서버(Java) 응답·오류",
+"cur": "Data saved successfully.",
+"state": "영문 그대로 → 번역 필요"
+},
+{
+"no": 115,
+"src": "ERP 오류",
+"lang": "한글+영문",
+"kind": "서버(Java) 응답·오류",
+"cur": "ERP Lỗi",
+"state": "단어 조합 번역 → 문장 번역 필요"
+},
+{
+"no": 116,
+"src": "ERP 요청 직렬화 실패",
+"lang": "한글+영문",
+"kind": "서버(Java) 응답·오류",
+"cur": "ERP 요청 직렬화 Thất bại",
+"state": "한글 남음 → 번역 필요"
+},
+{
+"no": 117,
+"src": "ERP 인증정보(",
+"lang": "한글+영문",
+"kind": "서버(Java) 응답·오류",
+"cur": "ERP 인증Thông tin(",
+"state": "한글 남음 → 번역 필요"
+},
+{
+"no": 118,
+"src": "Error printing: ",
+"lang": "영문",
+"kind": "서버(Java) 응답·오류",
+"cur": "Error printing: ",
+"state": "영문 그대로 → 번역 필요"
+},
+{
+"no": 119,
+"src": "File upload failed.",
+"lang": "영문",
+"kind": "알림 토스트(화면 상단)",
+"cur": "File upload failed.",
+"state": "영문 그대로 → 번역 필요"
+},
+{
+"no": 120,
+"src": "File uploaded successfully!",
+"lang": "영문",
+"kind": "알림 토스트(화면 상단)",
+"cur": "File uploaded successfully!",
+"state": "영문 그대로 → 번역 필요"
+},
+{
+"no": 121,
+"src": "Invoice_Date",
+"lang": "영문",
+"kind": "그리드 머리글",
+"cur": "Invoice_Date",
+"state": "영문 그대로 → 번역 필요"
+},
+{
+"no": 122,
+"src": "Invoice_No",
+"lang": "영문",
+"kind": "그리드 머리글",
+"cur": "Invoice_No",
+"state": "영문 그대로 → 번역 필요"
+},
+{
+"no": 123,
+"src": "JWT 토큰이 유효하지 않습니다.",
+"lang": "한글+영문",
+"kind": "서버(Java) 응답·오류",
+"cur": "JWT 토큰이 유효하지 Không.",
+"state": "한글 남음 → 번역 필요"
+},
+{
+"no": 124,
+"src": "Log In",
+"lang": "영문",
+"kind": "화면 문구(버튼·라벨)",
+"cur": "Log In",
+"state": "영문 그대로 → 번역 필요"
+},
+{
+"no": 125,
+"src": "LotNo",
+"lang": "영문",
+"kind": "그리드 머리글",
+"cur": "LotNo",
+"state": "영문 그대로 → 번역 필요"
+},
+{
+"no": 126,
+"src": "Lot_No",
+"lang": "영문",
+"kind": "그리드 머리글",
+"cur": "Lot_No",
+"state": "영문 그대로 → 번역 필요"
+},
+{
+"no": 127,
+"src": "Lot관리",
+"lang": "한글+영문",
+"kind": "그리드 머리글",
+"cur": "LotQuản lý",
+"state": "단어 조합 번역 → 문장 번역 필요"
+},
+{
+"no": 128,
+"src": "MES 오류",
+"lang": "한글+영문",
+"kind": "서버(Java) 응답·오류",
+"cur": "MES Lỗi",
+"state": "단어 조합 번역 → 문장 번역 필요"
+},
+{
+"no": 129,
+"src": "MES 요청 직렬화 실패",
+"lang": "한글+영문",
+"kind": "서버(Java) 응답·오류",
+"cur": "MES 요청 직렬화 Thất bại",
+"state": "한글 남음 → 번역 필요"
+},
+{
+"no": 130,
+"src": "MES수불 데이터가 생성되었습니다.",
+"lang": "한글+영문",
+"kind": "알림 토스트(화면 상단)",
+"cur": "MESNhập xuất Dữ liệu Đã tạo.",
+"state": "단어 조합 번역 → 문장 번역 필요"
+},
+{
+"no": 131,
+"src": "MODEL은 4~5자리로 입력해주세요.",
+"lang": "한글+영문",
+"kind": "알림 토스트(화면 상단)",
+"cur": "MODEL은 4~5Về (số) chữ số Vui lòng nhập.",
+"state": "한글 남음 → 번역 필요"
+},
+{
+"no": 132,
+"src": "MODEL을 먼저 입력해주세요.",
+"lang": "한글+영문",
+"kind": "알림 토스트(화면 상단)",
+"cur": "MODEL을 Trước tiên Vui lòng nhập.",
+"state": "한글 남음 → 번역 필요"
+},
+{
+"no": 133,
+"src": "P6Spy SQL Exception",
+"lang": "영문",
+"kind": "서버(Java) 응답·오류",
+"cur": "P6Spy SQL Exception",
+"state": "영문 그대로 → 번역 필요"
+},
+{
+"no": 134,
+"src": "PDF 변환 실패: ",
+"lang": "한글+영문",
+"kind": "서버(Java) 응답·오류",
+"cur": "PDF Chuyển đổi Thất bại:",
+"state": "단어 조합 번역 → 문장 번역 필요"
+},
+{
+"no": 135,
+"src": "PDF 생성 중 오류 발생",
+"lang": "한글+영문",
+"kind": "서버(Java) 응답·오류",
+"cur": "PDF tạo ra 중 Lỗi Phát sinh",
+"state": "한글 남음 → 번역 필요"
+},
+{
+"no": 136,
+"src": "Password",
+"lang": "영문",
+"kind": "화면 속성(제목·안내문)",
+"cur": "Password",
+"state": "영문 그대로 → 번역 필요"
+},
+{
+"no": 137,
+"src": "ROLE Id 는 필수 입력입니다.",
+"lang": "한글+영문",
+"kind": "메시지 문구(변수→팝업)",
+"cur": "ROLE Id 는 Bắt buộc Là mục nhập.",
+"state": "한글 남음 → 번역 필요"
+},
+{
+"no": 138,
+"src": "RW FROM LINE → FG WAREHOUSE / REWORK 생산라인 → 완제품 창고 CELL 입고",
+"lang": "한글+영문",
+"kind": "그리드 머리글",
+"cur": "RW FROM LINE → FG WAREHOUSE / REWORK Sản xuấtdòng → Thành phẩm nhà kho CELL Nhập kho",
+"state": "단어 조합 번역 → 문장 번역 필요"
+},
+{
+"no": 139,
+"src": "SHIP (A급)",
+"lang": "한글+영문",
+"kind": "그리드 머리글",
+"cur": "SHIP (A급)",
+"state": "한글 남음 → 번역 필요"
+},
+{
+"no": 140,
+"src": "SHIP (B급)",
+"lang": "한글+영문",
+"kind": "그리드 머리글",
+"cur": "SHIP (B급)",
+"state": "한글 남음 → 번역 필요"
+},
+{
+"no": 141,
+"src": "SHIP(A급)",
+"lang": "한글+영문",
+"kind": "그리드 머리글",
+"cur": "SHIP(A급)",
+"state": "한글 남음 → 번역 필요"
+},
+{
+"no": 142,
+"src": "SHIP(B급)",
+"lang": "한글+영문",
+"kind": "그리드 머리글",
+"cur": "SHIP(B급)",
+"state": "한글 남음 → 번역 필요"
+},
+{
+"no": 143,
+"src": "SYS RESOURCE ID 는 필수 입력입니다.",
+"lang": "한글+영문",
+"kind": "메시지 문구(변수→팝업)",
+"cur": "SYS RESOURCE ID 는 Bắt buộc Là mục nhập.",
+"state": "한글 남음 → 번역 필요"
+},
+{
+"no": 144,
+"src": "Serial관리",
+"lang": "한글+영문",
+"kind": "그리드 머리글",
+"cur": "SerialQuản lý",
+"state": "단어 조합 번역 → 문장 번역 필요"
+},
+{
+"no": 145,
+"src": "Sort Order",
+"lang": "영문",
+"kind": "그리드 머리글",
+"cur": "Sort Order",
+"state": "영문 그대로 → 번역 필요"
+},
+{
+"no": 146,
+"src": "TYPE 는 필수 입력입니다.",
+"lang": "한글+영문",
+"kind": "메시지 문구(변수→팝업)",
+"cur": "TYPE 는 Bắt buộc Là mục nhập.",
+"state": "한글 남음 → 번역 필요"
+},
+{
+"no": 147,
+"src": "Tray Cell",
+"lang": "영문",
+"kind": "그리드 머리글",
+"cur": "Tray Cell",
+"state": "영문 그대로 → 번역 필요"
+},
+{
+"no": 148,
+"src": "USD 1 = N 통화",
+"lang": "한글+영문",
+"kind": "팝업창 문구(버튼·라벨)",
+"cur": "USD 1 = N Tiền tệ",
+"state": "단어 조합 번역 → 문장 번역 필요"
+},
+{
+"no": 149,
+"src": "Unit Cost",
+"lang": "영문",
+"kind": "그리드 머리글",
+"cur": "Unit Cost",
+"state": "영문 그대로 → 번역 필요"
+},
+{
+"no": 150,
+"src": "[${도우코드}] 수량이 일치하지 않습니다.",
+"lang": "한글",
+"kind": "메시지 문구(변수→팝업)",
+"cur": "[${mã bột}] Số lượng hiệp định하지 Không.",
+"state": "한글 남음 → 번역 필요"
+},
+{
+"no": 151,
+"src": "[${도우코드}] 중복 입력입니다.",
+"lang": "한글",
+"kind": "메시지 문구(변수→팝업)",
+"cur": "[${mã bột}] trùng lặp Là mục nhập.",
+"state": "단어 조합 번역 → 문장 번역 필요"
+},
+{
+"no": 152,
+"src": "[ERROR] 오류 발생: ${error.message}",
+"lang": "한글+영문",
+"kind": "메시지 문구(변수→팝업)",
+"cur": "[ERROR] Lỗi Phát sinh: ${error.message}",
+"state": "단어 조합 번역 → 문장 번역 필요"
+},
+{
+"no": 153,
+"src": "[ERROR] 프로시저 실행 결과를 받지 못했습니다.",
+"lang": "한글+영문",
+"kind": "메시지 문구(변수→팝업)",
+"cur": "[ERROR] Thủ tục (procedure) Thực hiện kết quả를 받지 못했습니다.",
+"state": "한글 남음 → 번역 필요"
+},
+{
+"no": 154,
+"src": "adj_qty",
+"lang": "영문",
+"kind": "그리드 머리글",
+"cur": "adj_qty",
+"state": "영문 그대로 → 번역 필요"
+},
+{
+"no": 155,
+"src": "expen_sel",
+"lang": "영문",
+"kind": "그리드 머리글",
+"cur": "expen_sel",
+"state": "영문 그대로 → 번역 필요"
+},
+{
+"no": 156,
+"src": "in_amt",
+"lang": "영문",
+"kind": "그리드 머리글",
+"cur": "in_amt",
+"state": "영문 그대로 → 번역 필요"
+},
+{
+"no": 157,
+"src": "in_qty",
+"lang": "영문",
+"kind": "그리드 머리글",
+"cur": "in_qty",
+"state": "영문 그대로 → 번역 필요"
+},
+{
+"no": 158,
+"src": "prod category 변경에 실패하였습니다.",
+"lang": "한글+영문",
+"kind": "알림 토스트(화면 상단)",
+"cur": "prod category Thay đổi에 Đã thất bại.",
+"state": "한글 남음 → 번역 필요"
+},
+{
+"no": 159,
+"src": "saveData error",
+"lang": "영문",
+"kind": "서버(Java) 응답·오류",
+"cur": "saveData error",
+"state": "영문 그대로 → 번역 필요"
+},
+{
+"no": 160,
+"src": "① 재고조정(6272)",
+"lang": "한글",
+"kind": "화면 속성(제목·안내문)",
+"cur": "① Tồn khoĐiều chỉnh(6272)",
+"state": "단어 조합 번역 → 문장 번역 필요"
+},
+{
+"no": 161,
+"src": "② 재료비 원장",
+"lang": "한글",
+"kind": "화면 속성(제목·안내문)",
+"cur": "② Chi phí nguyên vật liệu 원장",
+"state": "한글 남음 → 번역 필요"
+},
+{
+"no": 162,
+"src": "⑥ 재공 기초",
+"lang": "한글",
+"kind": "화면 속성(제목·안내문)",
+"cur": "⑥ Bán thành phẩm Đầu kỳ",
+"state": "단어 조합 번역 → 문장 번역 필요"
+},
+{
+"no": 163,
+"src": "⑧ 재공 평가",
+"lang": "한글",
+"kind": "화면 속성(제목·안내문)",
+"cur": "⑧ Bán thành phẩm 평가",
+"state": "한글 남음 → 번역 필요"
+},
+{
+"no": 164,
+"src": "✅ 모든 금액수식이 정상입니다!",
+"lang": "한글",
+"kind": "그리드 빈 화면 안내문",
+"cur": "✅ Tất cả Công thức số tiền Bình thường!",
+"state": "단어 조합 번역 → 문장 번역 필요"
+},
+{
+"no": 165,
+"src": "✅ 모든 생산-재고 연결이 정상입니다!",
+"lang": "한글",
+"kind": "그리드 빈 화면 안내문",
+"cur": "✅ Tất cả Sản xuất-Tồn kho Kết nối Bình thường!",
+"state": "단어 조합 번역 → 문장 번역 필요"
+},
+{
+"no": 166,
+"src": "✅ 모든 수량수식이 정상입니다!",
+"lang": "한글",
+"kind": "그리드 빈 화면 안내문",
+"cur": "✅ Tất cả Công thức số lượng Bình thường!",
+"state": "단어 조합 번역 → 문장 번역 필요"
+},
+{
+"no": 167,
+"src": "✅ 모든 원가항목이 정상입니다!",
+"lang": "한글",
+"kind": "그리드 빈 화면 안내문",
+"cur": "✅ Tất cả Hạng mục giá thành Bình thường!",
+"state": "단어 조합 번역 → 문장 번역 필요"
+},
+{
+"no": 168,
+"src": "✅ 음수재고가 없습니다!",
+"lang": "한글",
+"kind": "그리드 빈 화면 안내문",
+"cur": "✅ Tồn kho âm Không có!",
+"state": "단어 조합 번역 → 문장 번역 필요"
+},
+{
+"no": 169,
+"src": "가져올 데이터가 없습니다.",
+"lang": "한글",
+"kind": "서버(Java) 응답·오류",
+"cur": "가져올 Dữ liệu Không có.",
+"state": "한글 남음 → 번역 필요"
+},
+{
+"no": 170,
+"src": "개발 합계",
+"lang": "한글",
+"kind": "그리드 그룹 머리글",
+"cur": "phát triển Tổng cộng",
+"state": "단어 조합 번역 → 문장 번역 필요"
+},
+{
+"no": 171,
+"src": "개발합계",
+"lang": "한글",
+"kind": "그리드 머리글(화면이 직접 만든 그리드)",
+"cur": "Tổng phát triển",
+"state": "문장 번역 있음(검수 필요)"
+},
+{
+"no": 172,
+"src": "검증",
+"lang": "한글",
+"kind": "그리드 머리글",
+"cur": "kiểm chứng",
+"state": "문장 번역 있음(검수 필요)"
+},
+{
+"no": 173,
+"src": "결산후C",
+"lang": "한글",
+"kind": "그리드 머리글",
+"cur": "Quyết toán후C",
+"state": "한글 남음 → 번역 필요"
+},
+{
+"no": 174,
+"src": "결산후D",
+"lang": "한글",
+"kind": "그리드 머리글",
+"cur": "Quyết toán후D",
+"state": "한글 남음 → 번역 필요"
+},
+{
+"no": 175,
+"src": "계정항목",
+"lang": "한글",
+"kind": "그리드 머리글",
+"cur": "Tài khoảnHạng mục",
+"state": "단어 조합 번역 → 문장 번역 필요"
+},
+{
+"no": 176,
+"src": "공정검사여부",
+"lang": "한글",
+"kind": "그리드 머리글",
+"cur": "Công đoạnKiểm traCó hay không",
+"state": "단어 조합 번역 → 문장 번역 필요"
+},
+{
+"no": 177,
+"src": "공정내부코드",
+"lang": "한글",
+"kind": "그리드 머리글",
+"cur": "Công đoạnBên trongMã",
+"state": "단어 조합 번역 → 문장 번역 필요"
+},
+{
+"no": 178,
+"src": "구매합계",
+"lang": "한글",
+"kind": "그리드 머리글(화면이 직접 만든 그리드)",
+"cur": "Tổng mua hàng",
+"state": "문장 번역 있음(검수 필요)"
+},
+{
+"no": 179,
+"src": "구분",
+"lang": "한글",
+"kind": "그리드 그룹 머리글",
+"cur": "Phân loại",
+"state": "문장 번역 있음(검수 필요)"
+},
+{
+"no": 180,
+"src": "권한이 없습니다. 관리자에게 문의하세요.",
+"lang": "한글",
+"kind": "알림 토스트(화면 상단)",
+"cur": "Quyền Không có. Cho quản trị viên Vui lòng liên hệ.",
+"state": "단어 조합 번역 → 문장 번역 필요"
+},
+{
+"no": 181,
+"src": "그리드가 초기화되지 않았습니다.",
+"lang": "한글",
+"kind": "알림 토스트(화면 상단)",
+"cur": "Lưới Chưa khởi tạo lại Đã không.",
+"state": "단어 조합 번역 → 문장 번역 필요"
+},
+{
+"no": 182,
+"src": "그리드를 찾을 수 없습니다.",
+"lang": "한글",
+"kind": "알림창(확인 버튼)",
+"cur": "Lưới Cần tìm 수 Không có.",
+"state": "한글 남음 → 번역 필요"
+},
+{
+"no": 183,
+"src": "기본단가처리",
+"lang": "한글",
+"kind": "그리드 머리글",
+"cur": "Cơ bảnĐơn giáXử lý",
+"state": "단어 조합 번역 → 문장 번역 필요"
+},
+{
+"no": 184,
+"src": "기준입니다. (예: KRW 1350, VND 25000)",
+"lang": "한글+영문",
+"kind": "팝업창 문구(버튼·라벨)",
+"cur": "Là tiêu chuẩn. (예: KRW 1350, VND 25000)",
+"state": "한글 남음 → 번역 필요"
+},
+{
+"no": 185,
+"src": "기초",
+"lang": "한글",
+"kind": "그리드 머리글",
+"cur": "Đầu kỳ",
+"state": "문장 번역 있음(검수 필요)"
+},
+{
+"no": 186,
+"src": "기초 / BOH (4=1+2+3)",
+"lang": "한글+영문",
+"kind": "그리드 머리글",
+"cur": "Đầu kỳ / BOH (4=1+2+3)",
+"state": "단어 조합 번역 → 문장 번역 필요"
+},
+{
+"no": 187,
+"src": "기초 / BOH (7=1+2+4+5)",
+"lang": "한글+영문",
+"kind": "그리드 그룹 머리글",
+"cur": "Đầu kỳ / BOH (7=1+2+4+5)",
+"state": "단어 조합 번역 → 문장 번역 필요"
+},
+{
+"no": 188,
+"src": "기초 / BOH (7=3+6)",
+"lang": "한글+영문",
+"kind": "그리드 머리글",
+"cur": "Đầu kỳ / BOH (7=3+6)",
+"state": "단어 조합 번역 → 문장 번역 필요"
+},
+{
+"no": 189,
+"src": "기타",
+"lang": "한글",
+"kind": "그리드 머리글(화면이 직접 만든 그리드)",
+"cur": "Khác",
+"state": "문장 번역 있음(검수 필요)"
+},
+{
+"no": 190,
+"src": "기타입고 / Other Input",
+"lang": "한글+영문",
+"kind": "그리드 그룹 머리글",
+"cur": "Nhập kho khác / Other Input",
+"state": "단어 조합 번역 → 문장 번역 필요"
+},
+{
+"no": 191,
+"src": "기타입고\\n(Re-work 입고)-SI검사",
+"lang": "한글+영문",
+"kind": "그리드 머리글",
+"cur": "Nhập kho khác\\n(Re-work Nhập kho)-SIKiểm tra",
+"state": "단어 조합 번역 → 문장 번역 필요"
+},
+{
+"no": 192,
+"src": "기타입출고 업로드",
+"lang": "한글",
+"kind": "팝업 제목",
+"cur": "Khác입Xuất kho Tải lên",
+"state": "한글 남음 → 번역 필요"
+},
+{
+"no": 193,
+"src": "기타입출고구분",
+"lang": "한글",
+"kind": "그리드 머리글",
+"cur": "Khác입Phân loại giao hàng",
+"state": "한글 남음 → 번역 필요"
+},
+{
+"no": 194,
+"src": "기타입출고금액 업로드",
+"lang": "한글",
+"kind": "팝업 제목",
+"cur": "Khác입Số tiền giao hàng Tải lên",
+"state": "한글 남음 → 번역 필요"
+},
+{
+"no": 195,
+"src": "기타출고 / Other Output",
+"lang": "한글+영문",
+"kind": "그리드 그룹 머리글",
+"cur": "Xuất kho khác / Other Output",
+"state": "단어 조합 번역 → 문장 번역 필요"
+},
+{
+"no": 196,
+"src": "기타출고(반제품 출고)",
+"lang": "한글",
+"kind": "그리드 그룹 머리글",
+"cur": "Xuất kho khác(Bán thành phẩm Xuất kho)",
+"state": "단어 조합 번역 → 문장 번역 필요"
+},
+{
+"no": 197,
+"src": "년월을 선택해주세요.",
+"lang": "한글",
+"kind": "알림 토스트(화면 상단)",
+"cur": "Năm/tháng Vui lòng chọn.",
+"state": "단어 조합 번역 → 문장 번역 필요"
+},
+{
+"no": 198,
+"src": "다운로드",
+"lang": "한글",
+"kind": "팝업창 문구(버튼·라벨)",
+"cur": "Tải xuống",
+"state": "문장 번역 있음(검수 필요)"
+},
+{
+"no": 199,
+"src": "단수보정구분",
+"lang": "한글",
+"kind": "그리드 머리글",
+"cur": "단수보정Phân loại",
+"state": "한글 남음 → 번역 필요"
+},
+{
+"no": 200,
+"src": "당월 불량(불량품 판매)",
+"lang": "한글",
+"kind": "그리드 머리글",
+"cur": "Tháng hiện tại Lỗi(Lỗi품 Bán hàng)",
+"state": "한글 남음 → 번역 필요"
+},
+{
+"no": 201,
+"src": "대표품번",
+"lang": "한글",
+"kind": "그리드 머리글",
+"cur": "대표Số sản phẩm",
+"state": "한글 남음 → 번역 필요"
+},
+{
+"no": 202,
+"src": "데이터 생성",
+"lang": "한글",
+"kind": "확인창(확인/취소)",
+"cur": "Dữ liệu tạo ra",
+"state": "단어 조합 번역 → 문장 번역 필요"
+},
+{
+"no": 203,
+"src": "데이터 확인 중 오류가 발생했습니다.",
+"lang": "한글",
+"kind": "서버(Java) 응답·오류",
+"cur": "Dữ liệu Xác nhận 중 Lỗi Đã xảy ra.",
+"state": "한글 남음 → 번역 필요"
+},
+{
+"no": 204,
+"src": "데이터가 없습니다. 조회 후 다시 시도해 주세요.",
+"lang": "한글",
+"kind": "알림 토스트(화면 상단)",
+"cur": "Dữ liệu Không có. Tìm kiếm 후 Lại Thử lại Vui lòng.",
+"state": "한글 남음 → 번역 필요"
+},
+{
+"no": 205,
+"src": "데이터를 저장 중 오류 발생",
+"lang": "한글",
+"kind": "알림 토스트(화면 상단)",
+"cur": "Dữ liệu Lưu 중 Lỗi Phát sinh",
+"state": "한글 남음 → 번역 필요"
+},
+{
+"no": 206,
+"src": "도우코드가 선택되지 않았습니다.",
+"lang": "한글",
+"kind": "알림 토스트(화면 상단)",
+"cur": "Mã Dowoo Chưa chọn Đã không.",
+"state": "단어 조합 번역 → 문장 번역 필요"
+},
+{
+"no": 207,
+"src": "등록된 환율이 없습니다.",
+"lang": "한글",
+"kind": "그리드 빈 화면 안내문",
+"cur": "Đã đăng ký Tỷ giá Không có.",
+"state": "단어 조합 번역 → 문장 번역 필요"
+},
+{
+"no": 208,
+"src": "로그아웃 되었습니다.\\n잠시 후 로그인 페이지로 이동합니다.",
+"lang": "한글",
+"kind": "알림 토스트(화면 상단)",
+"cur": "Đăng xuất Đã hoàn tất.\\nChốc lát 후 Nhật ký인 페이지로 이동Thực hiện.",
+"state": "한글 남음 → 번역 필요"
+},
+{
+"no": 209,
+"src": "로그아웃 중 오류 발생하였습니다.",
+"lang": "한글",
+"kind": "알림 토스트(화면 상단)",
+"cur": "Đăng xuất 중 Lỗi Phát sinh하였습니다.",
+"state": "한글 남음 → 번역 필요"
+},
+{
+"no": 210,
+"src": "로그아웃 하시겠습니까?",
+"lang": "한글",
+"kind": "확인창(예/아니오)",
+"cur": "Đăng xuất Bạn có muốn thực hiện??",
+"state": "단어 조합 번역 → 문장 번역 필요"
+},
+{
+"no": 211,
+"src": "마감된 월입니다 (",
+"lang": "한글",
+"kind": "서버(Java) 응답·오류",
+"cur": "Khóa sổ된 ThángLà (",
+"state": "한글 남음 → 번역 필요"
+},
+{
+"no": 212,
+"src": "매출원가",
+"lang": "한글",
+"kind": "그리드 그룹 머리글",
+"cur": "giá thành bán ra",
+"state": "문장 번역 있음(검수 필요)"
+},
+{
+"no": 213,
+"src": "먼저 대분류를 선택해주세요.",
+"lang": "한글",
+"kind": "알림 토스트(화면 상단)",
+"cur": "Trước tiên Phân loại lớn Vui lòng chọn.",
+"state": "단어 조합 번역 → 문장 번역 필요"
+},
+{
+"no": 214,
+"src": "모델 재료비 금액",
+"lang": "한글",
+"kind": "팝업 제목",
+"cur": "Model Chi phí nguyên vật liệu Số tiền",
+"state": "단어 조합 번역 → 문장 번역 필요"
+},
+{
+"no": 215,
+"src": "모델 정보",
+"lang": "한글",
+"kind": "팝업 제목",
+"cur": "Model Thông tin",
+"state": "단어 조합 번역 → 문장 번역 필요"
+},
+{
+"no": 216,
+"src": "모델 정보를 찾을 수 없습니다.",
+"lang": "한글",
+"kind": "알림 토스트(화면 상단)",
+"cur": "Model Thông tin Cần tìm 수 Không có.",
+"state": "한글 남음 → 번역 필요"
+},
+{
+"no": 217,
+"src": "무상",
+"lang": "한글",
+"kind": "그리드 머리글",
+"cur": "Miễn phí",
+"state": "문장 번역 있음(검수 필요)"
+},
+{
+"no": 218,
+"src": "반품종류",
+"lang": "한글",
+"kind": "그리드 머리글",
+"cur": "trở về종류",
+"state": "한글 남음 → 번역 필요"
+},
+{
+"no": 219,
+"src": "배율",
+"lang": "한글",
+"kind": "그리드 머리글",
+"cur": "배율",
+"state": "한글 남음 → 번역 필요"
+},
+{
+"no": 220,
+"src": "변경 하시겠습니까?",
+"lang": "한글",
+"kind": "확인창(예/아니오)",
+"cur": "Thay đổi Bạn có muốn thực hiện??",
+"state": "단어 조합 번역 → 문장 번역 필요"
+},
+{
+"no": 221,
+"src": "비가동보상",
+"lang": "한글",
+"kind": "그리드 머리글(화면이 직접 만든 그리드)",
+"cur": "Ngừng hoạt động보상",
+"state": "한글 남음 → 번역 필요"
+},
+{
+"no": 222,
+"src": "비밀번호 변경",
+"lang": "한글",
+"kind": "팝업 제목",
+"cur": "Mật khẩu Thay đổi",
+"state": "단어 조합 번역 → 문장 번역 필요"
+},
+{
+"no": 223,
+"src": "사용자 ID",
+"lang": "한글",
+"kind": "팝업창 속성(제목·안내문)",
+"cur": "người dùng ID",
+"state": "단어 조합 번역 → 문장 번역 필요"
+},
+{
+"no": 224,
+"src": "사용자 목록",
+"lang": "한글",
+"kind": "팝업 제목",
+"cur": "người dùng Danh sách",
+"state": "단어 조합 번역 → 문장 번역 필요"
+},
+{
+"no": 225,
+"src": "삭제",
+"lang": "한글",
+"kind": "팝업창 문구(버튼·라벨)",
+"cur": "Xóa",
+"state": "문장 번역 있음(검수 필요)"
+},
+{
+"no": 226,
+"src": "삭제 에러:",
+"lang": "한글",
+"kind": "확인창(확인/취소)",
+"cur": "Xóa Lỗi:",
+"state": "단어 조합 번역 → 문장 번역 필요"
+},
+{
+"no": 227,
+"src": "상세 로그",
+"lang": "한글",
+"kind": "팝업창 문구(버튼·라벨)",
+"cur": "Chi tiết Nhật ký",
+"state": "단어 조합 번역 → 문장 번역 필요"
+},
+{
+"no": 228,
+"src": "새 비밀번호",
+"lang": "한글",
+"kind": "팝업창 속성(제목·안내문)",
+"cur": "새 Mật khẩu",
+"state": "한글 남음 → 번역 필요"
+},
+{
+"no": 229,
+"src": "새 비밀번호 확인",
+"lang": "한글",
+"kind": "팝업창 속성(제목·안내문)",
+"cur": "새 Mật khẩu Xác nhận",
+"state": "한글 남음 → 번역 필요"
+},
+{
+"no": 230,
+"src": "색상",
+"lang": "한글",
+"kind": "그리드 머리글",
+"cur": "색상",
+"state": "한글 남음 → 번역 필요"
+},
+{
+"no": 231,
+"src": "생산수불 데이터가 생성되었습니다.",
+"lang": "한글",
+"kind": "알림 토스트(화면 상단)",
+"cur": "Nhập xuất sản xuất Dữ liệu Đã tạo.",
+"state": "단어 조합 번역 → 문장 번역 필요"
+},
+{
+"no": 232,
+"src": "선택된 모델이 없습니다.",
+"lang": "한글",
+"kind": "알림 토스트(화면 상단)",
+"cur": "Đã chọn Model Không có.",
+"state": "단어 조합 번역 → 문장 번역 필요"
+},
+{
+"no": 233,
+"src": "선택된 항목이 없습니다.",
+"lang": "한글",
+"kind": "알림 토스트(화면 상단)",
+"cur": "Đã chọn Hạng mục Không có.",
+"state": "단어 조합 번역 → 문장 번역 필요"
+},
+{
+"no": 234,
+"src": "세금계산서(국내매출) API 호출은 본사 전용입니다.",
+"lang": "한글+영문",
+"kind": "알림 토스트(화면 상단)",
+"cur": "Hóa đơn thuế(Trong nướcDoanh thu) API Gọi은 Trụ sở chính 전용Là.",
+"state": "한글 남음 → 번역 필요"
+},
+{
+"no": 235,
+"src": "세션이 만료되었습니다. 다시 로그인하세요.",
+"lang": "한글",
+"kind": "알림 토스트(화면 상단)",
+"cur": "Phiên (session) Đã hết hạn. Lại Vui lòng đăng nhập.",
+"state": "단어 조합 번역 → 문장 번역 필요"
+},
+{
+"no": 236,
+"src": "수량을 입력해주세요.",
+"lang": "한글",
+"kind": "메시지 문구(변수→팝업)",
+"cur": "Số lượng Vui lòng nhập.",
+"state": "단어 조합 번역 → 문장 번역 필요"
+},
+{
+"no": 237,
+"src": "수입통관관리번호",
+"lang": "한글",
+"kind": "그리드 머리글",
+"cur": "수입통관Quản lýcon số",
+"state": "한글 남음 → 번역 필요"
+},
+{
+"no": 238,
+"src": "수입통관번호",
+"lang": "한글",
+"kind": "그리드 머리글",
+"cur": "수입통관con số",
+"state": "한글 남음 → 번역 필요"
+},
+{
+"no": 239,
+"src": "수입통관일",
+"lang": "한글",
+"kind": "그리드 머리글",
+"cur": "수입통관Ngày",
+"state": "한글 남음 → 번역 필요"
+},
+{
+"no": 240,
+"src": "수출결재방법",
+"lang": "한글",
+"kind": "그리드 머리글",
+"cur": "수출결재방법",
+"state": "한글 남음 → 번역 필요"
+},
+{
+"no": 241,
+"src": "시스템 관리자에게 문의하십시오.\\nMessage:",
+"lang": "한글+영문",
+"kind": "알림 토스트(화면 상단)",
+"cur": "Hệ thống Cho quản trị viên Vui lòng liên hệ.\\nMessage:",
+"state": "단어 조합 번역 → 문장 번역 필요"
+},
+{
+"no": 242,
+"src": "실행 버튼을 클릭하면 ${this.params.yyyymm}월 ${this.params.site} 원장 매출상계를 배부를 실행 합니다",
+"lang": "한글",
+"kind": "메시지 문구(변수→팝업)",
+"cur": "Thực hiện Nút 클릭하면 ${this.params.yyyymm}Tháng ${this.params.site} 원장 Doanh thu상계를 Phân bổ를 Thực hiện Thực hiện",
+"state": "한글 남음 → 번역 필요"
+},
+{
+"no": 243,
+"src": "실행 버튼을 클릭하면 ${this.params.yyyymm}월 ${this.params.site} 원장 매출상계를 실행 합니다",
+"lang": "한글",
+"kind": "메시지 문구(변수→팝업)",
+"cur": "Thực hiện Nút 클릭하면 ${this.params.yyyymm}Tháng ${this.params.site} 원장 Doanh thu상계를 Thực hiện Thực hiện",
+"state": "한글 남음 → 번역 필요"
+},
+{
+"no": 244,
+"src": "아니오",
+"lang": "한글",
+"kind": "확인창 버튼",
+"cur": "아니오",
+"state": "한글 남음 → 번역 필요"
+},
+{
+"no": 245,
+"src": "알 수 없는 에러",
+"lang": "한글",
+"kind": "확인창(확인/취소)",
+"cur": "알 수 Không có Lỗi",
+"state": "한글 남음 → 번역 필요"
+},
+{
+"no": 246,
+"src": "알 수 없는 오류: ${error.message}",
+"lang": "한글",
+"kind": "알림 토스트(화면 상단)",
+"cur": "알 수 Không có Lỗi: ${error.message}",
+"state": "한글 남음 → 번역 필요"
+},
+{
+"no": 247,
+"src": "알 수 없는 인터페이스 key: ",
+"lang": "한글+영문",
+"kind": "서버(Java) 응답·오류",
+"cur": "알 수 Không có 인터페이스 key:",
+"state": "한글 남음 → 번역 필요"
+},
+{
+"no": 248,
+"src": "양산 합계",
+"lang": "한글",
+"kind": "그리드 그룹 머리글",
+"cur": "Sản xuất hàng loạt Tổng cộng",
+"state": "단어 조합 번역 → 문장 번역 필요"
+},
+{
+"no": 249,
+"src": "양산합계",
+"lang": "한글",
+"kind": "그리드 머리글(화면이 직접 만든 그리드)",
+"cur": "Tổng sản xuất hàng loạt",
+"state": "문장 번역 있음(검수 필요)"
+},
+{
+"no": 250,
+"src": "업로드",
+"lang": "한글",
+"kind": "팝업창 문구(버튼·라벨)",
+"cur": "Tải lên",
+"state": "문장 번역 있음(검수 필요)"
+},
+{
+"no": 251,
+"src": "업로드 파일",
+"lang": "한글",
+"kind": "팝업창 문구(버튼·라벨)",
+"cur": "Tải lên Tệp",
+"state": "단어 조합 번역 → 문장 번역 필요"
+},
+{
+"no": 252,
+"src": "엑셀 내보내기가 완료되었습니다.",
+"lang": "한글",
+"kind": "브라우저 기본 알림(alert)",
+"cur": "Excel Xuất ra Đã hoàn thành.",
+"state": "단어 조합 번역 → 문장 번역 필요"
+},
+{
+"no": 253,
+"src": "엑셀 템플릿 다운로드 실패: ",
+"lang": "한글",
+"kind": "서버(Java) 응답·오류",
+"cur": "Excel 템플릿 Tải xuống Thất bại:",
+"state": "한글 남음 → 번역 필요"
+},
+{
+"no": 254,
+"src": "영어",
+"lang": "한글",
+"kind": "그리드 머리글",
+"cur": "영어",
+"state": "한글 남음 → 번역 필요"
+},
+{
+"no": 255,
+"src": "예",
+"lang": "한글",
+"kind": "확인창 버튼",
+"cur": "예",
+"state": "한글 남음 → 번역 필요"
+},
+{
+"no": 256,
+"src": "완제품소요량",
+"lang": "한글",
+"kind": "그리드 머리글",
+"cur": "Thành phẩmĐịnh mức",
+"state": "단어 조합 번역 → 문장 번역 필요"
+},
+{
+"no": 257,
+"src": "외주관리여부",
+"lang": "한글",
+"kind": "그리드 머리글",
+"cur": "외주Quản lýCó hay không",
+"state": "한글 남음 → 번역 필요"
+},
+{
+"no": 258,
+"src": "외주업체",
+"lang": "한글",
+"kind": "그리드 머리글",
+"cur": "외주업체",
+"state": "한글 남음 → 번역 필요"
+},
+{
+"no": 259,
+"src": "원장단가",
+"lang": "한글",
+"kind": "그리드 머리글",
+"cur": "원장Đơn giá",
+"state": "한글 남음 → 번역 필요"
+},
+{
+"no": 260,
+"src": "원장매칭",
+"lang": "한글",
+"kind": "그리드 머리글",
+"cur": "원장매칭",
+"state": "한글 남음 → 번역 필요"
+},
+{
+"no": 261,
+"src": "원장사용량",
+"lang": "한글",
+"kind": "그리드 머리글",
+"cur": "원장Lượng sử dụng",
+"state": "한글 남음 → 번역 필요"
+},
+{
+"no": 262,
+"src": "원천구분",
+"lang": "한글",
+"kind": "그리드 머리글",
+"cur": "원천Phân loại",
+"state": "한글 남음 → 번역 필요"
+},
+{
+"no": 263,
+"src": "유상",
+"lang": "한글",
+"kind": "그리드 머리글",
+"cur": "Có tính phí",
+"state": "문장 번역 있음(검수 필요)"
+},
+{
+"no": 264,
+"src": "응답 본문이 비어 있음",
+"lang": "한글",
+"kind": "서버(Java) 응답·오류",
+"cur": "Phản hồi 본문이 비어 있음",
+"state": "한글 남음 → 번역 필요"
+},
+{
+"no": 265,
+"src": "응답 없음",
+"lang": "한글",
+"kind": "메시지 문구(변수→팝업)",
+"cur": "Phản hồi Không có",
+"state": "단어 조합 번역 → 문장 번역 필요"
+},
+{
+"no": 266,
+"src": "이미 처리 중입니다.",
+"lang": "한글",
+"kind": "알림 토스트(화면 상단)",
+"cur": "Đã Xử lý Đang thực hiện.",
+"state": "단어 조합 번역 → 문장 번역 필요"
+},
+{
+"no": 267,
+"src": "이전가격",
+"lang": "한글",
+"kind": "그리드 머리글(화면이 직접 만든 그리드)",
+"cur": "trước đó가격",
+"state": "한글 남음 → 번역 필요"
+},
+{
+"no": 268,
+"src": "인증규격",
+"lang": "한글",
+"kind": "그리드 머리글",
+"cur": "인증Quy cách",
+"state": "한글 남음 → 번역 필요"
+},
+{
+"no": 269,
+"src": "일본어",
+"lang": "한글",
+"kind": "그리드 머리글",
+"cur": "Ngày본어",
+"state": "한글 남음 → 번역 필요"
+},
+{
+"no": 270,
+"src": "입고 / INPUT",
+"lang": "한글+영문",
+"kind": "그리드 그룹 머리글",
+"cur": "Nhập kho / INPUT",
+"state": "단어 조합 번역 → 문장 번역 필요"
+},
+{
+"no": 271,
+"src": "입력하신 환율을 저장하시겠습니까?",
+"lang": "한글",
+"kind": "확인창(확인/취소)",
+"cur": "Đã nhập Tỷ giá Bạn có muốn lưu??",
+"state": "단어 조합 번역 → 문장 번역 필요"
+},
+{
+"no": 272,
+"src": "입출고구분",
+"lang": "한글",
+"kind": "그리드 머리글",
+"cur": "입Phân loại giao hàng",
+"state": "한글 남음 → 번역 필요"
+},
+{
+"no": 273,
+"src": "자재 업로드",
+"lang": "한글",
+"kind": "팝업 제목",
+"cur": "Vật tư Tải lên",
+"state": "단어 조합 번역 → 문장 번역 필요"
+},
+{
+"no": 274,
+"src": "작성중인 내용이 사라집니다. 계속하시겠습니까?",
+"lang": "한글",
+"kind": "확인창(확인/취소)",
+"cur": "Đang soạn Nội dung Sẽ biến mất. Bạn có muốn tiếp tục??",
+"state": "단어 조합 번역 → 문장 번역 필요"
+},
+{
+"no": 275,
+"src": "작업구분 선택",
+"lang": "한글",
+"kind": "팝업 제목",
+"cur": "Phân loại công việc Chọn",
+"state": "단어 조합 번역 → 문장 번역 필요"
+},
+{
+"no": 276,
+"src": "작업구분 정보를 찾을 수 없습니다.",
+"lang": "한글",
+"kind": "알림 토스트(화면 상단)",
+"cur": "Phân loại công việc Thông tin Cần tìm 수 Không có.",
+"state": "한글 남음 → 번역 필요"
+},
+{
+"no": 277,
+"src": "잘 못된 사용자 정보입니다.",
+"lang": "한글",
+"kind": "알림 토스트(화면 상단)",
+"cur": "잘 못된 người dùng Thông tinLà.",
+"state": "한글 남음 → 번역 필요"
+},
+{
+"no": 278,
+"src": "재고 / EOH",
+"lang": "한글+영문",
+"kind": "그리드 그룹 머리글",
+"cur": "Tồn kho / EOH",
+"state": "단어 조합 번역 → 문장 번역 필요"
+},
+{
+"no": 279,
+"src": "재고금액상세 업로드",
+"lang": "한글",
+"kind": "팝업 제목",
+"cur": "Chi tiết giá trị tồn kho Tải lên",
+"state": "단어 조합 번역 → 문장 번역 필요"
+},
+{
+"no": 280,
+"src": "재고자산구분",
+"lang": "한글",
+"kind": "그리드 머리글",
+"cur": "Tồn kho자산Phân loại",
+"state": "한글 남음 → 번역 필요"
+},
+{
+"no": 281,
+"src": "재공평가비율",
+"lang": "한글",
+"kind": "그리드 머리글",
+"cur": "Tỷ lệ đánh giá tồn công đoạn",
+"state": "문장 번역 있음(검수 필요)"
+},
+{
+"no": 282,
+"src": "재수출진행",
+"lang": "한글",
+"kind": "그리드 머리글",
+"cur": "재수출tiến bộ",
+"state": "한글 남음 → 번역 필요"
+},
+{
+"no": 283,
+"src": "저장",
+"lang": "한글",
+"kind": "팝업창 문구(버튼·라벨)",
+"cur": "Lưu",
+"state": "문장 번역 있음(검수 필요)"
+},
+{
+"no": 284,
+"src": "저장 할 정보가 없습니다.",
+"lang": "한글",
+"kind": "알림 토스트(화면 상단)",
+"cur": "Lưu 할 Thông tin Không có.",
+"state": "한글 남음 → 번역 필요"
+},
+{
+"no": 285,
+"src": "전월 불량(불량품 판매)",
+"lang": "한글",
+"kind": "그리드 머리글",
+"cur": "Tháng trước Lỗi(Lỗi품 Bán hàng)",
+"state": "한글 남음 → 번역 필요"
+},
+{
+"no": 286,
+"src": "전표",
+"lang": "한글",
+"kind": "그리드 머리글",
+"cur": "전표",
+"state": "한글 남음 → 번역 필요"
+},
+{
+"no": 287,
+"src": "전표도",
+"lang": "한글",
+"kind": "그리드 머리글",
+"cur": "전표도",
+"state": "한글 남음 → 번역 필요"
+},
+{
+"no": 288,
+"src": "전표유형",
+"lang": "한글",
+"kind": "그리드 머리글",
+"cur": "전표Loại",
+"state": "한글 남음 → 번역 필요"
+},
+{
+"no": 289,
+"src": "정상 처리되었습니다.",
+"lang": "한글",
+"kind": "알림 토스트(화면 상단)",
+"cur": "bình thường Đã xử lý.",
+"state": "단어 조합 번역 → 문장 번역 필요"
+},
+{
+"no": 290,
+"src": "제품 수불 (기초+원가)",
+"lang": "한글",
+"kind": "화면 속성(제목·안내문)",
+"cur": "Thành phẩm Nhập xuất (Đầu kỳ+Giá thành)",
+"state": "단어 조합 번역 → 문장 번역 필요"
+},
+{
+"no": 291,
+"src": "제품구분",
+"lang": "한글",
+"kind": "그리드 머리글(화면이 직접 만든 그리드)",
+"cur": "Phân loại sản phẩm",
+"state": "문장 번역 있음(검수 필요)"
+},
+{
+"no": 292,
+"src": "조정",
+"lang": "한글",
+"kind": "그리드 머리글(화면이 직접 만든 그리드)",
+"cur": "Điều chỉnh",
+"state": "문장 번역 있음(검수 필요)"
+},
+{
+"no": 293,
+"src": "조정금액",
+"lang": "한글",
+"kind": "그리드 머리글",
+"cur": "Điều chỉnhSố tiền",
+"state": "단어 조합 번역 → 문장 번역 필요"
+},
+{
+"no": 294,
+"src": "조회 중 오류가 발생했습니다.",
+"lang": "한글",
+"kind": "알림 토스트(화면 상단)",
+"cur": "Tìm kiếm 중 Lỗi Đã xảy ra.",
+"state": "한글 남음 → 번역 필요"
+},
+{
+"no": 295,
+"src": "중요도",
+"lang": "한글",
+"kind": "그리드 머리글",
+"cur": "중요도",
+"state": "한글 남음 → 번역 필요"
+},
+{
+"no": 296,
+"src": "지원하지 않는 파일 형식: ",
+"lang": "한글",
+"kind": "서버(Java) 응답·오류",
+"cur": "지원하지 않는 Tệp 형식:",
+"state": "한글 남음 → 번역 필요"
+},
+{
+"no": 297,
+"src": "최종결산단가",
+"lang": "한글",
+"kind": "그리드 머리글",
+"cur": "Cuối cùngQuyết toánĐơn giá",
+"state": "단어 조합 번역 → 문장 번역 필요"
+},
+{
+"no": 298,
+"src": "추가",
+"lang": "한글",
+"kind": "팝업창 문구(버튼·라벨)",
+"cur": "Thêm",
+"state": "문장 번역 있음(검수 필요)"
+},
+{
+"no": 299,
+"src": "출고 / OUTPUT",
+"lang": "한글+영문",
+"kind": "그리드 그룹 머리글",
+"cur": "Xuất kho / OUTPUT",
+"state": "단어 조합 번역 → 문장 번역 필요"
+},
+{
+"no": 300,
+"src": "출하기여수량",
+"lang": "한글",
+"kind": "그리드 머리글",
+"cur": "Xuất hàng기여Số lượng",
+"state": "한글 남음 → 번역 필요"
+},
+{
+"no": 301,
+"src": "충당금 기설정액",
+"lang": "한글",
+"kind": "그리드 머리글",
+"cur": "충당금 기설정액",
+"state": "한글 남음 → 번역 필요"
+},
+{
+"no": 302,
+"src": "충당금 잔액",
+"lang": "한글",
+"kind": "그리드 머리글",
+"cur": "충당금 Số dư",
+"state": "한글 남음 → 번역 필요"
+},
+{
+"no": 303,
+"src": "취득원가",
+"lang": "한글",
+"kind": "그리드 머리글",
+"cur": "취득Giá thành",
+"state": "한글 남음 → 번역 필요"
+},
+{
+"no": 304,
+"src": "취소",
+"lang": "한글",
+"kind": "확인창 버튼",
+"cur": "Hủy",
+"state": "문장 번역 있음(검수 필요)"
+},
+{
+"no": 305,
+"src": "카세트 합계",
+"lang": "한글",
+"kind": "그리드 그룹 머리글",
+"cur": "카세트 Tổng cộng",
+"state": "한글 남음 → 번역 필요"
+},
+{
+"no": 306,
+"src": "카세트합계",
+"lang": "한글",
+"kind": "그리드 머리글(화면이 직접 만든 그리드)",
+"cur": "카세트Tổng cộng",
+"state": "한글 남음 → 번역 필요"
+},
+{
+"no": 307,
+"src": "타계정입고",
+"lang": "한글",
+"kind": "그리드 그룹 머리글",
+"cur": "Nhập kho tài khoản khác",
+"state": "문장 번역 있음(검수 필요)"
+},
+{
+"no": 308,
+"src": "타계정입고 계",
+"lang": "한글",
+"kind": "그리드 머리글",
+"cur": "Đang nhập tài khoản khác 계",
+"state": "한글 남음 → 번역 필요"
+},
+{
+"no": 309,
+"src": "타계정출고 계",
+"lang": "한글",
+"kind": "그리드 머리글",
+"cur": "Lô hàng từ tài khoản khác 계",
+"state": "한글 남음 → 번역 필요"
+},
+{
+"no": 310,
+"src": "파일 다운로드 실패: ",
+"lang": "한글",
+"kind": "서버(Java) 응답·오류",
+"cur": "Tệp Tải xuống Thất bại:",
+"state": "단어 조합 번역 → 문장 번역 필요"
+},
+{
+"no": 311,
+"src": "파일 삭제 실패: ",
+"lang": "한글",
+"kind": "서버(Java) 응답·오류",
+"cur": "Tệp Xóa Thất bại:",
+"state": "단어 조합 번역 → 문장 번역 필요"
+},
+{
+"no": 312,
+"src": "판매관리비 계획",
+"lang": "한글",
+"kind": "그리드 그룹 머리글",
+"cur": "Chi phí bán hàng và quản lý Kế hoạch",
+"state": "단어 조합 번역 → 문장 번역 필요"
+},
+{
+"no": 313,
+"src": "판매관리비 합계",
+"lang": "한글",
+"kind": "그리드 그룹 머리글",
+"cur": "Chi phí bán hàng và quản lý Tổng cộng",
+"state": "단어 조합 번역 → 문장 번역 필요"
+},
+{
+"no": 314,
+"src": "표준원가",
+"lang": "한글",
+"kind": "그리드 머리글",
+"cur": "표준Giá thành",
+"state": "한글 남음 → 번역 필요"
+},
+{
+"no": 315,
+"src": "품목별투입 업로드",
+"lang": "한글",
+"kind": "팝업 제목",
+"cur": "Mặt hàng별Đầu vào Tải lên",
+"state": "한글 남음 → 번역 필요"
+},
+{
+"no": 316,
+"src": "프로시저 실행 로그",
+"lang": "한글",
+"kind": "팝업창 속성(제목·안내문)",
+"cur": "Thủ tục (procedure) Thực hiện Nhật ký",
+"state": "단어 조합 번역 → 문장 번역 필요"
+},
+{
+"no": 317,
+"src": "프로시저 실행 중 오류가 발생했습니다:",
+"lang": "한글",
+"kind": "알림 토스트(화면 상단)",
+"cur": "Thủ tục (procedure) Thực hiện 중 Lỗi Đã xảy ra:",
+"state": "한글 남음 → 번역 필요"
+},
+{
+"no": 318,
+"src": "프로시저 실행 중 오류가 발생했습니다: ",
+"lang": "한글",
+"kind": "서버(Java) 응답·오류",
+"cur": "Thủ tục (procedure) Thực hiện 중 Lỗi Đã xảy ra:",
+"state": "한글 남음 → 번역 필요"
+},
+{
+"no": 319,
+"src": "필름 이미지 다운로드 실패: ",
+"lang": "한글",
+"kind": "서버(Java) 응답·오류",
+"cur": "Phim (film) Đã지 Tải xuống Thất bại:",
+"state": "한글 남음 → 번역 필요"
+},
+{
+"no": 320,
+"src": "한글규격",
+"lang": "한글",
+"kind": "그리드 머리글",
+"cur": "한글Quy cách",
+"state": "한글 남음 → 번역 필요"
+},
+{
+"no": 321,
+"src": "해당월 데이터가 존재합니다. 기존 데이터를 삭제하시겠습니까?",
+"lang": "한글",
+"kind": "확인창(확인/취소)",
+"cur": "Tháng tương ứng Dữ liệu Đã tồn tại. hiện có Dữ liệu Bạn có muốn xóa??",
+"state": "단어 조합 번역 → 문장 번역 필요"
+},
+{
+"no": 322,
+"src": "행 ROLE ID 는 필수 입력입니다.",
+"lang": "한글+영문",
+"kind": "알림 토스트(화면 상단)",
+"cur": "행 ROLE ID 는 Bắt buộc Là mục nhập.",
+"state": "한글 남음 → 번역 필요"
+},
+{
+"no": 323,
+"src": "행 TYPE 는 필수 입력입니다.",
+"lang": "한글+영문",
+"kind": "알림 토스트(화면 상단)",
+"cur": "행 TYPE 는 Bắt buộc Là mục nhập.",
+"state": "한글 남음 → 번역 필요"
+},
+{
+"no": 324,
+"src": "행 메뉴ID 는 필수 입력입니다.",
+"lang": "한글",
+"kind": "알림 토스트(화면 상단)",
+"cur": "행 MenuID 는 Bắt buộc Là mục nhập.",
+"state": "한글 남음 → 번역 필요"
+},
+{
+"no": 325,
+"src": "현재 비밀번호",
+"lang": "한글",
+"kind": "팝업창 속성(제목·안내문)",
+"cur": "Hiện tại Mật khẩu",
+"state": "단어 조합 번역 → 문장 번역 필요"
+},
+{
+"no": 326,
+"src": "환율관리 (월평균)",
+"lang": "한글",
+"kind": "팝업창 문구(버튼·라벨)",
+"cur": "Quản lý tỷ giá (Bình quân tháng)",
+"state": "단어 조합 번역 → 문장 번역 필요"
+},
+{
+"no": 327,
+"src": "환율은",
+"lang": "한글",
+"kind": "팝업창 문구(버튼·라벨)",
+"cur": "Tỷ giá hối đoái là",
+"state": "문장 번역 있음(검수 필요)"
+},
+{
+"no": 328,
+"src": "회계단위",
+"lang": "한글",
+"kind": "그리드 머리글",
+"cur": "회계Đơn vị",
+"state": "한글 남음 → 번역 필요"
+},
+{
+"no": 329,
+"src": "회계합계",
+"lang": "한글",
+"kind": "그리드 머리글(화면이 직접 만든 그리드)",
+"cur": "회계Tổng cộng",
+"state": "한글 남음 → 번역 필요"
+},
+{
+"no": 330,
+"src": "회사",
+"lang": "한글",
+"kind": "그리드 머리글",
+"cur": "회사",
+"state": "한글 남음 → 번역 필요"
+}
+]
