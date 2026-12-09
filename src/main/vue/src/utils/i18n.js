@@ -3,7 +3,7 @@
 //  - trans(): 알림·확인창·그리드 문구처럼 코드에서 넘기는 문자열 번역
 //  - translateTree(): 화면 DOM 글자 번역 (전역 mixin, 팝업 감시에서 같이 사용)
 //  - observeOverlays(): 화면 영역 밖(body 직속)에 그려지는 팝업·알림창 감시 번역
-//  - installGridI18n(): RealGrid 머리글·묶음제목·합계행·빈 화면 안내문·엑셀 진행문구 번역
+//  - installGridI18n(): RealGrid 머리글·묶음제목·합계행·빈 화면 안내문·엑셀 진행문구 + 조회 결과 글자 값(표시만) 번역
 import { GridView, TreeView } from 'realgrid';
 
 let koToVi = {};      // 1차: 전체 문장 매칭
@@ -176,9 +176,39 @@ function trFooter(f) {
   return f;
 }
 
+// 조회 결과(데이터 셀) 값 번역 — 화면 표시 글자만 바꾸고 데이터(저장값)는 그대로 둔다.
+// RealGrid는 글자 열(숫자 형식 없는 열 포함)의 표시 글자를 displayCallback으로 만든다.
+// 한글이 있는 문자열만 번역하고 나머지 값은 받은 그대로 돌려준다(숫자 표시 영향 없음).
+const cellCache = new Map();
+function trCellValue(v) {
+  if (typeof v !== 'string' || !HANGUL.test(v)) return v;
+  let t = cellCache.get(v);
+  if (t === undefined) {
+    t = trans(v);
+    if (cellCache.size > 20000) cellCache.clear();
+    cellCache.set(v, t);
+  }
+  return t;
+}
+
+function wrapDisplayCallback(orig) {
+  if (orig && orig.__i18n) return orig;
+  const fn = typeof orig === 'function'
+    ? function (grid, index, value) { return trCellValue(orig.call(this, grid, index, value)); }
+    : function (grid, index, value) {
+      // 기본 동작과 같게: 객체 값은 JSON 글자로
+      if (value !== null && typeof value === 'object' && !(value instanceof Date)) return JSON.stringify(value);
+      return trCellValue(value);
+    };
+  fn.__i18n = true;
+  return fn;
+}
+
 function trColumn(col) {
   if (!col || typeof col !== 'object') return col;
   const c = { ...col };
+  if (c.fieldName || c.displayCallback) c.displayCallback = wrapDisplayCallback(c.displayCallback);
+  if (Array.isArray(c.labels)) c.labels = c.labels.map((l) => trCellValue(l)); // 목록(lookup) 표시 글자
   if (c.header !== undefined) c.header = trHeader(c.header);
   if (c.footer !== undefined) c.footer = trFooter(c.footer);
   if (c.footers !== undefined) c.footers = trFooter(c.footers);
@@ -224,6 +254,8 @@ function wrapView(P) {
   wrap('setColumnProperty', ([col, prop, value, ...rest]) => {
     if (prop === 'header') value = trHeader(value);
     else if (prop === 'footer' || prop === 'footers') value = trFooter(value);
+    else if (prop === 'displayCallback') value = wrapDisplayCallback(value);
+    else if (prop === 'labels' && Array.isArray(value)) value = value.map((l) => trCellValue(l));
     return [col, prop, value, ...rest];
   });
   wrap('setOptions', ([opts, ...rest]) => {
