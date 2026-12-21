@@ -91,7 +91,9 @@ export default {
     apiCallClick() {
       if (!this.params.yyyymm) { this.$toast && this.$toast('error', '년월 선택해주세요.'); return; }
       const yyyymm = this.params.yyyymm.replaceAll('-', '');
-      // ERP DataBlock (정의서_자재 v1.0 - 자재조회 BSSDAItemInfo): 필수 필드 없음(마스터 전체조회), 필터는 빈값
+      // ERP DataBlock (정의서_자재 v1.0 - 자재조회 BSSDAItemInfo): 필터는 빈값(마스터 전체).
+      // ★품목구분(workingTag)은 서버(ErpApiClient/IfService)가 I(완제품·서비스)·M(주·부자재) 2회 호출해 합쳐 적재
+      //   → 원·부자재 누락 방지. (화면은 단일 호출, 2-pass·병합은 서버 처리)
       this.callIface({
         key: 'MATERIAL', selCode: 'ACTUAL', yyyymm: yyyymm,
         params: { ItemName: '', ItemNo: '', Spec: '', AssetName: '', site: this.siteMap[this.params.site] },

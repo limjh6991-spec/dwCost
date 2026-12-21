@@ -20,6 +20,8 @@ import org.springframework.stereotype.Service;
 import org.springframework.transaction.annotation.Transactional;
 import com.fasterxml.jackson.databind.JsonNode;
 import com.fasterxml.jackson.databind.ObjectMapper;
+import com.fasterxml.jackson.databind.node.ArrayNode;
+import com.fasterxml.jackson.databind.node.ObjectNode;
 
 import java.util.ArrayList;
 import java.util.LinkedHashMap;
@@ -77,9 +79,14 @@ public class IfServiceImpl implements IfService {
         // 1) 소스 호출
         String json;
         try {
-            json = (ep.source() == IfSource.MES)
-                    ? mes.call(ep, req.getParams())
-                    : erp.call(ep, req.getParams());
+            if (ep.source() == IfSource.ERP && ep.multiTag() != null) {
+                // 자재조회: workingTag I(완제품·서비스)·M(주·부자재) 2-pass → 행 블록 병합 후 1회 적재
+                json = erpMultiTag(ep, req.getParams(), ep.multiTag());
+            } else {
+                json = (ep.source() == IfSource.MES)
+                        ? mes.call(ep, req.getParams())
+                        : erp.call(ep, req.getParams());
+            }
         } catch (RuntimeException ex) {
             // 호출 자체 실패(네트워크/cert 미설정 등)도 요청 내용과 함께 화면에 노출
             throw new IfFetchException(ex.getMessage(), debugPayload(maskedReq, null));
@@ -125,6 +132,47 @@ public class IfServiceImpl implements IfService {
         // 진단용: 마스킹 요청 + ERP/MES 실응답을 결과에 실어 화면 콘솔(F12)에서 확인 가능
         result.setDebug(debugPayload(maskedReq, json));
         return result;
+    }
+
+    /**
+     * 복수 workingTag(품목구분) 2-pass 호출 후 각 응답의 행 블록을 하나로 합쳐 반환.
+     * 자재조회(BSSDAItemInfo)는 root workingTag=I(완제품·서비스)만으론 원·부자재(M)가 빠지므로,
+     * I·M 을 각각 호출해 행 블록(예: DataBlock3)을 이어붙인다 → 적재 프로시저(전량 DELETE 후 INSERT)는 1회만 실행.
+     * 각 pass 는 ERP 오류를 태그와 함께 즉시 드러내고, 병합 결과는 기존 적재/0건 가드/변환 흐름을 그대로 탄다.
+     * @param multi [0]=응답 행 블록명, [1..]=호출할 workingTag 목록
+     */
+    private String erpMultiTag(IfEndpoint ep, Map<String, Object> params, String[] multi) {
+        String dataBlock = multi[0];
+        ObjectNode base = null;
+        ArrayNode merged = om.createArrayNode();
+        for (int i = 1; i < multi.length; i++) {
+            String tag = multi[i];
+            String body = erp.call(ep, params, tag);
+            if (body == null || body.isBlank()) {
+                throw new IllegalStateException("자재조회(workingTag=" + tag + ") 응답 본문이 비어 있음");
+            }
+            assertNoResponseError(ep, body);   // 각 pass 의 ERP 오류(권한 등)를 태그와 함께 즉시 노출
+            JsonNode root;
+            try {
+                root = om.readTree(body);
+            } catch (Exception e) {
+                throw new IllegalStateException("자재조회(workingTag=" + tag + ") 응답 JSON 파싱 실패: " + e.getMessage());
+            }
+            JsonNode block = root.path(dataBlock);
+            if (block.isArray()) {
+                merged.addAll((ArrayNode) block);
+            }
+            if (base == null && root.isObject()) {
+                base = ((ObjectNode) root).deepCopy();   // 첫 응답을 틀로(DataBlock1/2 등 보존 — 디버그용)
+            }
+        }
+        if (base == null) base = om.createObjectNode();
+        base.set(dataBlock, merged);   // 행 블록을 I·M 합친 배열로 교체 → 적재 프로시저가 전량 INSERT
+        try {
+            return om.writeValueAsString(base);
+        } catch (Exception e) {
+            throw new IllegalStateException("자재조회 2-pass 응답 병합 직렬화 실패: " + e.getMessage());
+        }
     }
 
     /**

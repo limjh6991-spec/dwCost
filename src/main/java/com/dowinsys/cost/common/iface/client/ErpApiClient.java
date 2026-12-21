@@ -43,6 +43,14 @@ public class ErpApiClient {
      * @return 응답 JSON 본문 문자열
      */
     public String call(IfEndpoint endpoint, Map<String, Object> dataBlock) {
+        return call(endpoint, dataBlock, "I");
+    }
+
+    /**
+     * workingTag(품목구분) 지정 호출. 기존 call(ep,db) = workingTag "I" 와 동일 경로.
+     * 자재조회(BSSDAItemInfo)는 I(완제품·서비스)만으론 원·부자재(M)가 빠지므로 I·M 각각 호출 시 사용.
+     */
+    public String call(IfEndpoint endpoint, Map<String, Object> dataBlock, String workingTag) {
         IfProperties.Erp erp = props.getErp();
         String base = erp.baseUrlFor(endpoint.site());   // HQ→hqBaseUrl, VN→baseUrl (없으면 baseUrl 폴백)
         if (base == null || base.isBlank()) {
@@ -54,11 +62,11 @@ public class ErpApiClient {
         }
 
         String url = base + endpoint.path();
-        String body = buildEnvelope(erp, endpoint, dataBlock);
+        String body = buildEnvelope(erp, endpoint, dataBlock, workingTag);
 
         // 진단용: 실제 전송 요청 로깅 (인증정보 마스킹)
-        log.info("[ERP-REQ] {} serviceSeq={} pgmSeq={} methodSeq={} POST {}",
-                endpoint.name(), endpoint.serviceSeq(), endpoint.pgmSeq(), endpoint.methodSeq(), url);
+        log.info("[ERP-REQ] {} workingTag={} serviceSeq={} pgmSeq={} methodSeq={} POST {}",
+                endpoint.name(), workingTag, endpoint.serviceSeq(), endpoint.pgmSeq(), endpoint.methodSeq(), url);
         log.info("[ERP-REQ] {} body={}", endpoint.name(), maskSecrets(body, erp));
 
         HttpHeaders headers = new HttpHeaders();
@@ -66,18 +74,23 @@ public class ErpApiClient {
         HttpEntity<String> req = new HttpEntity<>(body, headers);
 
         ResponseEntity<String> res = rest.postForEntity(url, req, String.class);
-        log.info("[ERP-RES] {} status={} body={}", endpoint.name(), res.getStatusCode(), res.getBody());
+        log.info("[ERP-RES] {} workingTag={} status={} body={}", endpoint.name(), workingTag, res.getStatusCode(), res.getBody());
         return res.getBody();
     }
 
     /** 진단용: 실제 전송할 봉투를 인증정보 마스킹한 문자열로 반환 (F12 debug 노출용, 비밀값 미포함) */
     public String maskedRequest(IfEndpoint endpoint, Map<String, Object> dataBlock) {
+        return maskedRequest(endpoint, dataBlock, "I");
+    }
+
+    /** 진단용(F12): workingTag 지정 봉투를 인증정보 마스킹 문자열로 반환 */
+    public String maskedRequest(IfEndpoint endpoint, Map<String, Object> dataBlock, String workingTag) {
         IfProperties.Erp erp = props.getErp();
-        return maskSecrets(buildEnvelope(erp, endpoint, dataBlock), erp);
+        return maskSecrets(buildEnvelope(erp, endpoint, dataBlock, workingTag), erp);
     }
 
     /** 영림원 봉투 구성: { "ROOT": { cert..., serviceSeq/pgmSeq(인터페이스별), "data": { "ROOT": { "DataBlock1": [dataBlock] } } } } */
-    private String buildEnvelope(IfProperties.Erp erp, IfEndpoint ep, Map<String, Object> dataBlock) {
+    private String buildEnvelope(IfProperties.Erp erp, IfEndpoint ep, Map<String, Object> dataBlock, String workingTag) {
         String site = ep.site();   // site 별 인증정보 (HQ→hq* 폴백 VN)
         Map<String, Object> root = new LinkedHashMap<>();
         root.put("certId", erp.certIdFor(site));
@@ -88,7 +101,9 @@ public class ErpApiClient {
         root.put("languageSeq", ep.languageSeq() != null ? ep.languageSeq() : erp.getLanguageSeq());
         root.put("securityType", 0);
         root.put("userId", "");
-        root.put("workingTag", "I");   // 정의서 Root Param 필수(I=조회). 품목 등 부가정보(AddInfo) 포함 응답 경로에 필요 — 영림원 정상 샘플 재현
+        // 정의서 Root Param 필수. 대부분 엔드포인트는 "I"(조회) 고정 — 품목 등 부가정보(AddInfo) 포함 응답 경로.
+        // ★자재조회(BSSDAItemInfo)에선 이 값이 품목구분으로 작동: I=완제품·서비스(≈801) / M=주·부자재(≈6,945) → 자재만 I·M 2-pass.
+        root.put("workingTag", (workingTag == null || workingTag.isBlank()) ? "I" : workingTag);
         // 인터페이스별 seq (InterFace 정의서 ver1.8). serviceSeq/pgmSeq = ERP Method 라우팅·권한 판단 키.
         if (ep.serviceSeq() != null) root.put("serviceSeq", ep.serviceSeq());
         root.put("methodSeq", ep.methodSeq() != null ? ep.methodSeq() : 1);
