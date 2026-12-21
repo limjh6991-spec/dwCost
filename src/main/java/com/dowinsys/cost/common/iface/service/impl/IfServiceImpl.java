@@ -80,7 +80,7 @@ public class IfServiceImpl implements IfService {
         String json;
         try {
             if (ep.source() == IfSource.ERP && ep.multiTag() != null) {
-                // 자재조회: workingTag I(완제품·서비스)·M(주·부자재) 2-pass → 행 블록 병합 후 1회 적재
+                // 자재조회: 품목구분(DataBlock1.WorkingTag) I(완제품·서비스)·M(주·부자재) 2-pass → 행 블록 병합 후 1회 적재
                 json = erpMultiTag(ep, req.getParams(), ep.multiTag());
             } else {
                 json = (ep.source() == IfSource.MES)
@@ -135,11 +135,14 @@ public class IfServiceImpl implements IfService {
     }
 
     /**
-     * 복수 workingTag(품목구분) 2-pass 호출 후 각 응답의 행 블록을 하나로 합쳐 반환.
-     * 자재조회(BSSDAItemInfo)는 root workingTag=I(완제품·서비스)만으론 원·부자재(M)가 빠지므로,
-     * I·M 을 각각 호출해 행 블록(예: DataBlock3)을 이어붙인다 → 적재 프로시저(전량 DELETE 후 INSERT)는 1회만 실행.
-     * 각 pass 는 ERP 오류를 태그와 함께 즉시 드러내고, 병합 결과는 기존 적재/0건 가드/변환 흐름을 그대로 탄다.
-     * @param multi [0]=응답 행 블록명, [1..]=호출할 workingTag 목록
+     * 복수 품목구분(DataBlock1.WorkingTag) 2-pass 호출 후 각 응답의 행 블록을 하나로 합쳐 반환.
+     * 자재조회(BSSDAItemInfo)는 완제품·서비스(I)만으론 원·부자재(M)가 빠지므로, 품목구분 I·M 을
+     * 각각 호출해 행 블록(예: DataBlock3)을 이어붙인다 → 적재 프로시저(전량 DELETE 후 INSERT)는 1회만 실행.
+     * ★레버: 품목구분은 전문 DataBlock1 의 WorkingTag 필드로 지정한다(화면 조회조건 params 에 WorkingTag 를
+     *   실어 buildEnvelope 기본값 "A" 를 덮어씀). root workingTag(조회모드)는 품목구분이 아니다 —
+     *   root 를 "M"으로 주면 조회가 깨져 8건만 나옴을 실호출로 확인(2026-12-21).
+     * 각 pass 는 ERP 오류를 품목구분과 함께 즉시 드러내고, 병합 결과는 기존 적재/0건 가드/변환 흐름을 그대로 탄다.
+     * @param multi [0]=응답 행 블록명, [1..]=DataBlock1.WorkingTag 로 넣을 품목구분 목록
      */
     private String erpMultiTag(IfEndpoint ep, Map<String, Object> params, String[] multi) {
         String dataBlock = multi[0];
@@ -147,18 +150,24 @@ public class IfServiceImpl implements IfService {
         ArrayNode merged = om.createArrayNode();
         for (int i = 1; i < multi.length; i++) {
             String tag = multi[i];
-            String body = erp.call(ep, params, tag);
+            // 품목구분을 DataBlock1.WorkingTag 로 전달(원본 params 불변 — 새 맵에 복사 후 덮어씀). root 는 조회모드 "I" 고정.
+            Map<String, Object> passParams = new LinkedHashMap<>();
+            if (params != null) passParams.putAll(params);
+            passParams.put("WorkingTag", tag);
+            String body = erp.call(ep, passParams);
             if (body == null || body.isBlank()) {
-                throw new IllegalStateException("자재조회(workingTag=" + tag + ") 응답 본문이 비어 있음");
+                throw new IllegalStateException("자재조회(품목구분=" + tag + ") 응답 본문이 비어 있음");
             }
-            assertNoResponseError(ep, body);   // 각 pass 의 ERP 오류(권한 등)를 태그와 함께 즉시 노출
+            assertNoResponseError(ep, body);   // 각 pass 의 ERP 오류(권한 등)를 품목구분과 함께 즉시 노출
             JsonNode root;
             try {
                 root = om.readTree(body);
             } catch (Exception e) {
-                throw new IllegalStateException("자재조회(workingTag=" + tag + ") 응답 JSON 파싱 실패: " + e.getMessage());
+                throw new IllegalStateException("자재조회(품목구분=" + tag + ") 응답 JSON 파싱 실패: " + e.getMessage());
             }
             JsonNode block = root.path(dataBlock);
+            int rows = block.isArray() ? block.size() : 0;
+            log.info("[IF] {} 품목구분 WorkingTag={} 수신 {}행", ep.name(), tag, rows);   // 진단: pass 별 행수(원·부자재 유입 확인)
             if (block.isArray()) {
                 merged.addAll((ArrayNode) block);
             }

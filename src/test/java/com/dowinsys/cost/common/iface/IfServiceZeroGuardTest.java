@@ -8,6 +8,7 @@ import static org.mockito.ArgumentMatchers.anyString;
 import static org.mockito.ArgumentMatchers.eq;
 import static org.mockito.Mockito.mock;
 import static org.mockito.Mockito.never;
+import static org.mockito.Mockito.times;
 import static org.mockito.Mockito.verify;
 import static org.mockito.Mockito.when;
 
@@ -84,22 +85,30 @@ class IfServiceZeroGuardTest {
         assertEquals("success", r.getStatus());
     }
 
-    /** 자재조회(MATERIAL): workingTag I·M 2회 호출 → DataBlock3 병합 후 1회 적재(원·부자재 누락 방지) */
+    /** 자재조회(MATERIAL): 품목구분(DataBlock1.WorkingTag) I·M 2회 호출 → DataBlock3 병합 후 1회 적재(원·부자재 누락 방지) */
     @Test
     void materialTwoPassMergesIandM() {
-        when(erp.call(any(), any(), eq("I"))).thenReturn("{\"DataBlock3\":[{\"ItemNo\":\"FIN-1\"}]}");
-        when(erp.call(any(), any(), eq("M")))
-                .thenReturn("{\"DataBlock3\":[{\"ItemNo\":\"RAW-1\"},{\"ItemNo\":\"RAW-2\"}]}");
+        // 품목구분은 params 의 WorkingTag 로 전달됨(root 아님) → 그 값으로 응답 분기
+        when(erp.call(any(), any())).thenAnswer(inv -> {
+            Map<?, ?> p = inv.getArgument(1);
+            return "M".equals(p.get("WorkingTag"))
+                    ? "{\"DataBlock3\":[{\"ItemNo\":\"RAW-1\"},{\"ItemNo\":\"RAW-2\"}]}"
+                    : "{\"DataBlock3\":[{\"ItemNo\":\"FIN-1\"}]}";
+        });
         when(loadMapper.loadMaster(anyString(), anyString(), anyString())).thenReturn(3);
         ArgumentCaptor<String> jsonCap = ArgumentCaptor.forClass(String.class);
+        @SuppressWarnings("rawtypes")
+        ArgumentCaptor<Map> paramCap = ArgumentCaptor.forClass(Map.class);
 
         IfFetchResult r = service.fetch(req("MATERIAL"));
 
         assertEquals("success", r.getStatus());
         assertEquals(3, r.getLoaded());
-        // I·M 각각 호출됐는지
-        verify(erp).call(any(), any(), eq("I"));
-        verify(erp).call(any(), any(), eq("M"));
+        // 2회 호출 + 각 pass 의 DataBlock1.WorkingTag 가 I·M 이었는지
+        verify(erp, times(2)).call(any(), paramCap.capture());
+        String wtags = paramCap.getAllValues().get(0).get("WorkingTag")
+                + "," + paramCap.getAllValues().get(1).get("WorkingTag");
+        assertTrue(wtags.contains("I") && wtags.contains("M"), wtags);
         // 병합된 단일 적재 — DataBlock3 에 I·M 행이 모두 담겼는지
         verify(loadMapper).loadMaster(eq("UP_VN_IF_LOAD_MATERIAL"), jsonCap.capture(), anyString());
         String merged = jsonCap.getValue();
@@ -109,12 +118,15 @@ class IfServiceZeroGuardTest {
         verify(loadMapper).runXform("UP_VN_IF_XFORM_MATERIAL", "202611", "ACTUAL", "VN");
     }
 
-    /** 자재조회 2-pass 중 한 pass 라도 ERP 오류면 전체 실패(병합·적재 안 함) */
+    /** 자재조회 2-pass 중 한 pass(M) 라도 ERP 오류면 전체 실패(병합·적재 안 함) */
     @Test
     void materialTwoPassFailsOnErpError() {
-        when(erp.call(any(), any(), eq("I"))).thenReturn("{\"DataBlock3\":[{\"ItemNo\":\"FIN-1\"}]}");
-        when(erp.call(any(), any(), eq("M")))
-                .thenReturn("{\"ErrorMessage\":[{\"Status\":\"50000\",\"Result\":\"50000|권한없음|path|16\"}]}");
+        when(erp.call(any(), any())).thenAnswer(inv -> {
+            Map<?, ?> p = inv.getArgument(1);
+            return "M".equals(p.get("WorkingTag"))
+                    ? "{\"ErrorMessage\":[{\"Status\":\"50000\",\"Result\":\"50000|권한없음|path|16\"}]}"
+                    : "{\"DataBlock3\":[{\"ItemNo\":\"FIN-1\"}]}";
+        });
 
         assertThrows(IfFetchException.class, () -> service.fetch(req("MATERIAL")));
         verify(loadMapper, never()).loadMaster(anyString(), anyString(), anyString());
