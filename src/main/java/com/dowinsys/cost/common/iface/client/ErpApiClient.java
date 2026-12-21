@@ -47,9 +47,9 @@ public class ErpApiClient {
     }
 
     /**
-     * root workingTag(조회모드) 지정 호출 — 범용 seam. 기존 call(ep,db) = workingTag "I" 와 동일 경로.
-     * ※주의: root workingTag 는 품목구분이 아니다(자재 I/M 분리는 DataBlock1.WorkingTag 로 하며
-     *   서비스 erpMultiTag 가 2-arg call 로 처리). 현재 운영 호출은 모두 "I"(조회) 고정.
+     * Root workingTag 지정 호출. 기존 call(ep,db) = workingTag "I" 와 동일 경로.
+     * ★자재조회(BSSDAItemInfo)에서 Root workingTag 가 품목구분이다(정의서 v1.0): I=완제품·서비스 / M=주·부자재.
+     *   서비스 erpMultiTag 가 I·M 2회 호출 시 사용(DataBlock1 은 정의서 전체 필드와 함께 보냄).
      */
     public String call(IfEndpoint endpoint, Map<String, Object> dataBlock, String workingTag) {
         IfProperties.Erp erp = props.getErp();
@@ -102,9 +102,8 @@ public class ErpApiClient {
         root.put("languageSeq", ep.languageSeq() != null ? ep.languageSeq() : erp.getLanguageSeq());
         root.put("securityType", 0);
         root.put("userId", "");
-        // 정의서 Root Param 필수. 모든 운영 호출 "I"(조회) 고정 — 품목 등 부가정보(AddInfo) 포함 응답 경로.
-        // ※이 값은 조회모드이지 품목구분이 아니다(실호출 반증 2026-12-21: root="M"→조회 깨져 8건).
-        //   자재 완제품(I)/주·부자재(M) 분리는 DataBlock1.WorkingTag 로 한다(아래 block.put 참고).
+        // 정의서 Root Param 필수. 대부분 엔드포인트는 "I" 고정. ★자재조회(BSSDAItemInfo)에선 이 Root workingTag 가
+        //   품목구분(정의서 v1.0): I=완제품·서비스(≈801) / M=주·부자재(≈6,945) → 자재만 I·M 2-pass(서비스 erpMultiTag).
         root.put("workingTag", (workingTag == null || workingTag.isBlank()) ? "I" : workingTag);
         // 인터페이스별 seq (InterFace 정의서 ver1.8). serviceSeq/pgmSeq = ERP Method 라우팅·권한 판단 키.
         if (ep.serviceSeq() != null) root.put("serviceSeq", ep.serviceSeq());
@@ -115,9 +114,7 @@ public class ErpApiClient {
 
         // DataBlock1 = 영림원 표준 envelope 필드 + 화면 조회조건 병합 (거래처 샘플 구조)
         Map<String, Object> block = new LinkedHashMap<>();
-        // 기본 "A". ★자재조회 품목구분 레버: dataBlock(params)에 WorkingTag 가 있으면 아래 putAll 이 덮어씀
-        //   (완제품·서비스 I / 주·부자재 M). 서비스 erpMultiTag 가 pass 별로 I·M 을 실어 보낸다.
-        block.put("WorkingTag", "A");
+        block.put("WorkingTag", "A");   // DataBlock1 행작업 태그(정의서 샘플 "A"). 품목구분 아님 → 품목구분은 Root workingTag(위)
         block.put("IDX_NO", 1);
         block.put("Status", "0");
         block.put("DataSeq", 1);

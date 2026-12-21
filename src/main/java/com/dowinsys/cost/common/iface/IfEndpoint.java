@@ -145,21 +145,21 @@ public enum IfEndpoint {
     public boolean skipClosingGuard() { EnumSet<Trait> f = FLAGS.get(this); return f != null && f.contains(Trait.SKIP_CLOSING_GUARD); }
 
     // ================================================================
-    // 복수 품목구분(DataBlock1.WorkingTag) 2-pass 호출 설정.
-    //   ERP 자재조회(BSSDAItemInfo)는 DataBlock1 의 WorkingTag 로 품목구분을 거른다(가설, 2026-12 검증중):
-    //     I = 완제품·서비스(≈801) / M = 주자재·부자재(≈6,945). 두 조건을 각각 호출해야 전체가 나옴.
-    //   ※주의: root workingTag(조회모드)는 품목구분이 아니다 — root 를 "M"으로 주면 조회가 깨져 8건만 반환됨을
-    //     실호출로 확인(2026-12-21). 그래서 레버를 DataBlock1.WorkingTag 로 옮김(서비스 erpMultiTag).
+    // 복수 품목구분(Root workingTag) 2-pass 호출 설정.
+    //   ERP 자재조회(BSSDAItemInfo)는 전문 Root 의 workingTag 로 품목구분을 거른다(자재조회 정의서 v1.0):
+    //     I = 완제품·서비스(≈801) / M = 주자재·부자재(≈6,945). 두 값을 각각 호출해야 전체가 나옴.
     //   기존(단일 "I")에선 원·부자재가 통째로 빠져 결산 자재분류(DOI_VN_MATERIAL)에서 누락 → 2026-12 발견.
-    //   값 = {[0]=응답 행 블록명, [1..]=DataBlock1.WorkingTag 로 넣을 품목구분 목록}. 적재 프로시저
+    //   ※DataBlock1.WorkingTag("A")는 행작업 태그이지 품목구분이 아니다. 또한 정의서 샘플대로 DataBlock1
+    //     전체 필드(SMStatus='2001002' 등)를 보내야 M(자재) 조회가 전체를 돌려줌 → 서비스 materialDataBlock().
+    //   값 = {[0]=응답 행 블록명, [1..]=Root workingTag 로 넣을 품목구분 목록}. 적재 프로시저
     //   (전량 DELETE 후 INSERT)는 1회만 실행돼야 하므로, 서비스가 각 pass 응답의 행 블록을 합쳐 한 번만 적재한다.
     //   ※VN MATERIAL 만 해당. HQ MATERIAL_HQ 는 소요자재(BOM, ITEM_PROC_MAT)라 무관.
     // ================================================================
     private static final Map<IfEndpoint, String[]> MULTI_TAG = new EnumMap<>(IfEndpoint.class);
     static {
-        MULTI_TAG.put(MATERIAL, new String[]{"DataBlock3", "I", "M"});   // 자재조회: 품목구분 I·M 으로 DataBlock3 행을 합쳐 적재
+        MULTI_TAG.put(MATERIAL, new String[]{"DataBlock3", "I", "M"});   // 자재조회: Root workingTag I·M 으로 DataBlock3 행을 합쳐 적재
     }
-    /** 복수 품목구분 2-pass 설정 ([0]=행 블록, [1..]=DataBlock1.WorkingTag 목록). null이면 기존 단일(I 1회) 호출. */
+    /** 복수 품목구분 2-pass 설정 ([0]=행 블록, [1..]=Root workingTag 목록). null이면 기존 단일(I 1회) 호출. */
     public String[] multiTag() { return MULTI_TAG.get(this); }
 
     /** 화면에서 넘어온 key(대소문자 무시)로 조회 */
