@@ -235,7 +235,10 @@ export default {
       }
       const yyyymm = this.params.yyyymm.replaceAll('-', '');
       // ERP DataBlock 조회조건 (InterFace 정의서 ver1.8 - 부서별계정별비용)
-      // 선택 년월 → 회계기간(월초~월말), 코스트센터 기준(DeptOrCCtr=1)
+      // 선택 년월 → 회계기간(월초~월말), 코스트센터 기준(DeptOrCCtr)
+      // VINA ERP 는 조건값이 바뀜(부서 0→4013001, 코스트센터 1→4013002, 2026-12-24 VINA ERP팀 회신).
+      // 이전 값 1 로 호출하면 코스트센터명에 부서명이 들어온다. 본사 ERP 는 변경 통보가 없어 1 유지.
+      const deptOrCCtr = this.isVN ? 4013002 : 1;
       const y = Number(yyyymm.slice(0, 4));
       const m = Number(yyyymm.slice(4, 6));
       const lastDay = new Date(y, m, 0).getDate();
@@ -249,7 +252,7 @@ export default {
           AccDateFr: `${yyyymm}01`,
           AccDateTo: `${yyyymm}${String(lastDay).padStart(2, '0')}`,
           UMCostType: 0, SlipUnit: 0, DeptSeq: 0, IncludeLow: '',
-          DeptOrCCtr: 1, UMCCtrKind: 0, LanguageSeq: 0,
+          DeptOrCCtr: deptOrCCtr, UMCCtrKind: 0, LanguageSeq: 0,
         },
         successLabel: '부서별계정별비용',
         onSuccess: () => this.getDataList(),
